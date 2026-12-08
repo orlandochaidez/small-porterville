@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Small Porterville - 3D render</title>
+<style>html,body,#cesiumContainer{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#fff}.cesium-viewer,#cesiumContainer>div{position:relative;width:100%;height:100%;overflow:hidden}canvas{display:block;width:100% !important;height:100% !important}#cesiumContainer canvas{width:100% !important;height:100% !important}</style>
+<script src="/cesium/Build/Cesium/Cesium.js"></script>
+</head>
+<body>
+<div id="cesiumContainer"></div>
+<script>
+(function () {
+  // Config is injected by render.js via Playwright addInitScript before load.
+  // Never put a Google API key in this file or in a URL.
+  var CFG = window.__CFG__ || {};
+  var LAT = CFG.lat != null ? CFG.lat : 36.0653;
+  var LON = CFG.lon != null ? CFG.lon : -119.0168;
+  var WIDTH_M = CFG.widthMeters || 400;   // orthographic frustum width, metres
+  var RANGE_M = CFG.rangeMeters || 1200;  // camera distance from centre, metres
+  // Ground ellipsoidal height at downtown Porterville, verified from
+  // the depth grid: ground samples cluster at 105-125 m, mean ~112 m.
+  // (Orthometric elevation is ~140 m; the geoid here is ~-30 m.)
+  // BUG FIX 2026-11-30: the centre was defined at height 0 (ellipsoid
+  // surface), so the camera ray hit the real ground ~110 m NE of the
+  // intended centre (camera is NE, looking SW-down at 45 deg, so a
+  // higher ground plane intercepts the ray earlier, closer to camera).
+  // Define the centre at ground height so the screen centre is the
+  // intended block.
+  var GROUND_H = 110;
+  var STRIDE = CFG.depthStride || 32;     // depth sample every N pixels
+  var MODE = CFG.mode || 'render';        // 'render' or 'check-only'
+  var KEY = CFG.key || '';
+
+  window.__STATUS__ = { stage: 'starting', error: null, tilesLoaded: false, tilesRequested: 0 };
+  window.__DONE__ = false;
+  window.__ERROR__ = null;
+  window.__DEPTH__ = null;
+
+  function fail(msg) {
+    window.__STATUS__.stage = 'error';
+    window.__STATUS__.error = String(msg);
+    window.__ERROR__ = String(msg);
+    window.__DONE__ = true;
+    console.error('[render] ' + msg);
+  }
+
+  async function init() {
+    try {
+      if (!window.Cesium) { fail('MISSING_CESIUM: Cesium.js did not load'); return; }
+      window.__STATUS__.stage = 'cesium-loaded';
+      window.__STATUS__.cesiumVersion = Cesium.VERSION;
+
+      // WebGL2 probe. CesiumJS 1.147 renders only on WebGL2.
+      var probe = document.createElement('canvas');
+      var gl = probe.getContext('webgl2');
+      if (!gl) { fail('NO_WEBGL2: headless browser has no WebGL2 context (SwiftShader flags missing?)'); return; }
+      window.__STATUS__.webgl2 = true;
+      window.__STATUS__.webglRenderer = gl.getParameter(gl.RENDERER) || null;
+
+      if (KEY) { Cesium.GoogleMaps.defaultApiKey = KEY; }
+
+      var viewer = new Cesium.Viewer('cesiumContainer', {
+        globe: false,
+        imageryProvider: false,
+        baseLayerPicker: false,
+        geocoder: false,
+        homeButton: false,
+        sceneModePicker: false,
+        navigationHelpButton: false,
+        animation: false,
+        timeline: false,
+        fullscreenButton: false,
+        vrButton: false,
+        infoBox: false,
+        selectionIndicator: false,
+        shadows: false,
+        requestRenderMode: true,
+        contextOptions: { webgl: { preserveDrawingBuffer: true } }
+      });
+      window.__VIEWER__ = viewer;
+      // BUG FIX 2026-11-30: the Cesium canvas was stuck at the default
+      // 300x150 HTML canvas size, because render.html never loaded
+      // Cesium's widgets.css and had no canvas width/height rule.
+      // The container was 2048x2048, the frustum was 400 m, the camera
+      // was correct, but only a 300x150 patch at the top-left ever
+      // rendered, and pickPosition outside that patch returned garbage
+      // (heights down to -3411 m, lon/lat spanning ~3 km). Force the
+      // canvas to fill the container and resize the widget explicitly.
+      try {
+        // Explicit pixel sizes, not percentages: height:100% on the
+        // canvas resolved to 1024 px (half the container) in the
+        // previous run, because the .cesium-viewer div has no definite
+        // height without widgets.css. 2048 px explicit is unambiguous.
+        var cont = document.getElementById('cesiumContainer');
+        cont.style.width = '2048px'; cont.style.height = '2048px';
+        if (viewer.canvas.parentElement) {
+          viewer.canvas.parentElement.style.width = '2048px';
+          viewer.canvas.parentElement.style.height = '2048px';
+        }
+        viewer.canvas.style.width = '2048px';
+        viewer.canvas.style.height = '2048px';
+        if (viewer.resize) { viewer.resize(); }
+        if (viewer.forceResize) { viewer.forceResize(); }
+      } catch (e) { console.warn('[render] resize failed: ' + e); }
+      if (viewer.canvas.width !== 2048 || viewer.canvas.height !== 2048) {
+        console.warn('[render] canvas is ' + viewer.canvas.width + 'x' + viewer.canvas.height + ' after resize, expected 2048x2048');
+      }
+      viewer.scene.backgroundColor = Cesium.Color.WHITE;
+      // Guarded: with globe:false some of these are undefined in Cesium 1.147.
+      if (viewer.scene.skyBox) { viewer.scene.skyBox.show = false; }
+      if (viewer.scene.skyAtmosphere) { viewer.scene.skyAtmosphere.show = false; }
+      if (viewer.scene.sun) { viewer.scene.sun.show = false; }
+      if (viewer.scene.moon) { viewer.scene.moon.show = false; }
+      if (viewer.scene.fog) { viewer.scene.fog.enabled = false; }
+      if (viewer.scene.shadowMap) { viewer.scene.shadowMap.enabled = false; }
+      if (viewer.scene.globe) { viewer.scene.globe.show = false; }
+      // Fixed midday sun so renders are reproducible, not time-of-day dependent.
+      viewer.clock.currentTime = Cesium.JulianDate.fromIso8601('2026-11-30T19:00:00Z');
+      viewer.clock.shouldAnimate = false;
+
+      // --- Camera geometry: 45 deg tilt, looking southwest ---
+      // View direction (ENU): southwest and down 45 deg =
+      //   east -0.5, north -0.5, up -0.7071. Camera sits opposite that,
+      //   northeast and above the centre, at RANGE_M.
+      var center = Cesium.Cartesian3.fromDegrees(LON, LAT, GROUND_H);
+      var enu = Cesium.Transforms.eastNorthUpToFixedFrame(center);
+      var offset = new Cesium.Cartesian3(RANGE_M * 0.5, RANGE_M * 0.5, RANGE_M * 0.70710678);
+      var camPos = Cesium.Matrix4.multiplyByPoint(enu, offset, new Cesium.Cartesian3());
+      viewer.camera.setView({
+        destination: camPos,
+        orientation: {
+          heading: Cesium.Math.toRadians(225), // southwest
+          pitch: Cesium.Math.toRadians(-45),   // 45 deg down
+          roll: 0
+        }
+      });
+      // Orthographic: no perspective foreshortening, one scale everywhere.
+      // switchToOrthographicFrustum() picks a width from the camera distance;
+      // override it so the footprint is exactly WIDTH_M.
+      viewer.camera.switchToOrthographicFrustum();
+      viewer.camera.frustum.width = WIDTH_M;
+      viewer.camera.frustum.aspectRatio = 1;
+      viewer.camera.frustum.near = 1;
+      viewer.camera.frustum.far = 10000;
+      // Resize again after the camera is set: CesiumWidget.resize()
+      // calls configureCameraFrustum(), which overwrites aspectRatio
+      // from the canvas size (2048/2048 = 1, correct here) but leaves
+      // width alone. Re-assert width after it, in case it ever changes.
+      try { if (viewer.resize) { viewer.resize(); } } catch (e) {}
+      viewer.camera.frustum.width = WIDTH_M;
+      viewer.camera.frustum.aspectRatio = 1;
+      viewer.scene.requestRender();
+      window.__STATUS__.stage = 'camera-set';
+      // constructor.name is minified ("Yd") in the production Cesium build,
+      // so test with instanceof instead of the name string.
+      window.__STATUS__.frustumIsOrtho = viewer.camera.frustum instanceof Cesium.OrthographicFrustum;
+      window.__STATUS__.frustumWidth = viewer.camera.frustum.width;
+      window.__STATUS__.headingDeg = 225;
+      window.__STATUS__.pitchDeg = -45;
+
+      // Diagnostic: capture the live camera/frustum/canvas state at a
+      // stage, so a later reset can be caught (width was 400 at camera-set
+      // but the first real render behaved ~10x wider). Keep this, it is
+      // cheap and is the only way to prove the final camera state.
+      window.__DIAG__ = {};
+      function captureDiag(stage) {
+        try {
+          var cam = viewer.camera;
+          var fr = cam.frustum;
+          var off = fr.offCenterFrustum || null;
+          var posC = Cesium.Cartographic.fromCartesian(cam.positionWC);
+          function w2w(lon, lat, h) {
+            try {
+              // Cesium 1.147: worldToWindowCoordinates, not the older
+              // wgs84ToWindowCoordinates name (that call threw, which
+              // is why centreWindow was always null before this fix).
+              var p = Cesium.SceneTransforms.worldToWindowCoordinates(viewer.scene, Cesium.Cartesian3.fromDegrees(lon, lat, h || 0));
+              return p ? { x: Math.round(p.x * 10) / 10, y: Math.round(p.y * 10) / 10 } : null;
+            } catch (e) { return { error: String(e).slice(0, 120) }; }
+          }
+          window.__DIAG__[stage] = {
+            canvasW: viewer.canvas.width, canvasH: viewer.canvas.height,
+            canvasClientW: viewer.canvas.clientWidth, canvasClientH: viewer.canvas.clientHeight,
+            containerW: document.getElementById('cesiumContainer').clientWidth,
+            containerH: document.getElementById('cesiumContainer').clientHeight,
+            parentW: viewer.canvas.parentElement ? viewer.canvas.parentElement.clientWidth : null,
+            parentH: viewer.canvas.parentElement ? viewer.canvas.parentElement.clientHeight : null,
+            parentClass: viewer.canvas.parentElement ? viewer.canvas.parentElement.className : null,
+            drawingBufferW: viewer.scene.drawingBufferWidth, drawingBufferH: viewer.scene.drawingBufferHeight,
+            pixelRatio: viewer.scene.pixelRatio,
+            innerW: window.innerWidth, innerH: window.innerHeight,
+            camLon: Cesium.Math.toDegrees(posC.longitude), camLat: Cesium.Math.toDegrees(posC.latitude), camHeight: posC.height,
+            camHeading: Cesium.Math.toDegrees(cam.heading), camPitch: Cesium.Math.toDegrees(cam.pitch), camRoll: Cesium.Math.toDegrees(cam.roll),
+            dirWC: [cam.directionWC.x, cam.directionWC.y, cam.directionWC.z].map(function (v) { return Math.round(v * 10000) / 10000; }),
+            upWC: [cam.upWC.x, cam.upWC.y, cam.upWC.z].map(function (v) { return Math.round(v * 10000) / 10000; }),
+            rightWC: [cam.rightWC.x, cam.rightWC.y, cam.rightWC.z].map(function (v) { return Math.round(v * 10000) / 10000; }),
+            frustumWidth: fr.width, frustumAspect: fr.aspectRatio, frustumNear: fr.near, frustumFar: fr.far,
+            offCenter: off ? { left: off.left, right: off.right, top: off.top, bottom: off.bottom } : null,
+            centreWindow: w2w(LON, LAT, GROUND_H),
+            east200Window: w2w(LON + 0.002, LAT, GROUND_H),
+            north200Window: w2w(LON, LAT + 0.0018, GROUND_H),
+            west200Window: w2w(LON - 0.002, LAT, GROUND_H),
+            south200Window: w2w(LON, LAT - 0.0018, GROUND_H)
+          };
+        } catch (e) { window.__DIAG__[stage] = { error: String(e) }; }
+      }
+      window.__CAPTURE_DIAG__ = captureDiag;
+      captureDiag('camera-set');
+
+      if (MODE === 'check-only') {
+        window.__STATUS__.diag = window.__DIAG__;
+        window.__STATUS__.stage = 'check-only-ok';
+        window.__DONE__ = true;
+        return;
+      }
+
+      if (!KEY) { fail('MISSING_KEY: GOOGLE_3D_TILES_KEY env var is not set'); return; }
+
+      // Google's own Cesium example sets 18 simultaneous requests to tile.googleapis.com.
+      Cesium.RequestScheduler.requestsByServer['tile.googleapis.com:443'] = 18;
+
+      window.__STATUS__.stage = 'loading-tileset';
+      var tileset;
+      try {
+        // Cesium 1.124+: async factory, no sync Cesium3DTileset constructor.
+        // Signature verified in cesium 1.147.0 Source/Cesium.d.ts:
+        //   createGooglePhotorealistic3DTileset({ key, onlyUsingWithGoogleGeocoder }, tilesetOptions)
+        tileset = await Cesium.createGooglePhotorealistic3DTileset(
+          { key: KEY, onlyUsingWithGoogleGeocoder: true },
+          { maximumScreenSpaceError: (window.__CFG__ && window.__CFG__.maxSSE) || 8, showCreditsOnScreen: true }
+        );
+      } catch (e) {
+        // Fallback to the raw root tileset URL, the form in Google's own docs.
+        console.warn('[render] createGooglePhotorealistic3DTileset failed, trying fromUrl: ' + e);
+        try {
+          tileset = await Cesium.Cesium3DTileset.fromUrl(
+            'https://tile.googleapis.com/v1/3dtiles/root.json?key=' + encodeURIComponent(KEY),
+            { maximumScreenSpaceError: (window.__CFG__ && window.__CFG__.maxSSE) || 8, showCreditsOnScreen: true }
+          );
+        } catch (e2) {
+          fail('TILESET_LOAD_FAILED: ' + (e2 && e2.message ? e2.message : e2));
+          return;
+        }
+      }
+      viewer.scene.primitives.add(tileset);
+      window.__TILESET__ = tileset;
+      window.__STATUS__.stage = 'tileset-added';
+      viewer.scene.requestRender();
+
+      // Wait until tiles stop loading. Poll tilesLoaded for 3 stable polls.
+      // Settle budget comes from the driver (default 150 s); parallel runs
+      // on a small VM need longer because SwiftShader is CPU-starved.
+      var settleMs = (window.__CFG__ && window.__CFG__.settleTimeoutMs) || 150000;
+      var stable = 0;
+      var waited = 0;
+      while (waited < settleMs) {
+        await new Promise(function (r) { setTimeout(r, 500); });
+        waited += 500;
+        viewer.scene.requestRender();
+        var loaded = false;
+        try { loaded = !!tileset.tilesLoaded; } catch (e) { loaded = false; }
+        window.__STATUS__.tilesLoaded = loaded;
+        try { window.__STATUS__.tilesRequested = tileset.statistics ? tileset.statistics.numberOfTilesCulledWithChildrenUnion : 0; } catch (e) {}
+        if (loaded) { stable += 1; if (stable >= 3) { break; } } else { stable = 0; }
+      }
+      if (!window.__STATUS__.tilesLoaded) {
+        fail('TILES_NEVER_SETTLED: tileset did not report tilesLoaded within ' + Math.round(settleMs / 1000) + 's (key invalid, coverage thin, or network blocked)');
+        return;
+      }
+      window.__STATUS__.stage = 'tiles-settled';
+      viewer.scene.requestRender();
+      await new Promise(function (r) { setTimeout(r, 1000); });
+      captureDiag('tiles-settled');
+      window.__STATUS__.diag = window.__DIAG__;
+      // Re-assert the camera state AFTER the tileset settles.
+      try { if (viewer.resize) { viewer.resize(); } } catch (e) {}
+      viewer.camera.setView({
+        destination: camPos,
+        orientation: {
+          heading: Cesium.Math.toRadians(225),
+          pitch: Cesium.Math.toRadians(-45),
+          roll: 0
+        }
+      });
+      viewer.camera.switchToOrthographicFrustum();
+      viewer.camera.frustum.width = WIDTH_M;
+      viewer.camera.frustum.aspectRatio = 1;
+      viewer.camera.frustum.near = 1;
+      viewer.camera.frustum.far = 10000;
+      try { if (viewer.resize) { viewer.resize(); } } catch (e) {}
+      viewer.camera.frustum.width = WIDTH_M;
+      viewer.camera.frustum.aspectRatio = 1;
+      viewer.scene.requestRender();
+      await new Promise(function (r) { setTimeout(r, 1000); });
+      viewer.scene.requestRender();
+      await new Promise(function (r) { setTimeout(r, 500); });
+      captureDiag('tiles-settled-reapplied');
+      window.__STATUS__.diag = window.__DIAG__;
+
+      // --- Depth grid: sample pickPosition every STRIDE px (Dylan: every 8 px;
+      // we use 32 px for the single test tile, 64x64 samples at 2048 px) ---
+      // BUG FIX 2026-11-30: pickPosition outside the rendered canvas (or
+      // on sky / far plane) used to return points on a sloping plane
+      // through the camera ray, with heights down to -3411 m and lon/lat
+      // spanning ~3 km. Those are not ground. Drop them: keep only
+      // samples with a plausible Porterville height (0 to 500 m, ground
+      // is ~140 m, tallest buildings well under 250 m) and within 2 km
+      // of the centre. Report kept/dropped counts separately.
+      var samples = [];
+      var minH = Infinity, maxH = -Infinity;
+      var kept = 0, dropped = 0;
+      var W = 2048, H = 2048;
+      for (var y = 0; y < H; y += STRIDE) {
+        for (var x = 0; x < W; x += STRIDE) {
+          var pos = null;
+          try {
+            if (viewer.scene.pickPositionSupported) {
+              pos = viewer.scene.pickPosition(new Cesium.Cartesian2(x, y));
+            }
+          } catch (e) { pos = null; }
+          if (pos) {
+            var c = Cesium.Cartographic.fromCartesian(pos);
+            var lonDeg = Cesium.Math.toDegrees(c.longitude);
+            var latDeg = Cesium.Math.toDegrees(c.latitude);
+            var dLonM = (lonDeg - LON) * 111320 * Math.cos(LAT * Math.PI / 180);
+            var dLatM = (latDeg - LAT) * 110540;
+            var distM = Math.sqrt(dLonM * dLonM + dLatM * dLatM);
+            if (c.height >= 0 && c.height <= 500 && distM <= 2000) {
+              var rec = { x: x, y: y, lon: lonDeg, lat: latDeg, height: c.height };
+              if (c.height < minH) { minH = c.height; }
+              if (c.height > maxH) { maxH = c.height; }
+              samples.push(rec);
+              kept += 1;
+            } else {
+              samples.push({ x: x, y: y, lon: null, lat: null, height: null });
+              dropped += 1;
+            }
+          } else {
+            samples.push({ x: x, y: y, lon: null, lat: null, height: null });
+            dropped += 1;
+          }
+        }
+      }
+      window.__DEPTH__ = {
+        width: W, height: H, stride: STRIDE,
+        minHeight: minH === Infinity ? null : minH,
+        maxHeight: maxH === -Infinity ? null : maxH,
+        kept: kept, dropped: dropped,
+        samples: samples
+      };
+      window.__STATUS__.depthSamples = samples.length;
+      window.__STATUS__.depthValid = kept;
+      window.__STATUS__.depthDropped = dropped;
+      window.__STATUS__.depthMinHeight = window.__DEPTH__.minHeight;
+      window.__STATUS__.depthMaxHeight = window.__DEPTH__.maxHeight;
+
+      // Grayscale height image (64x64 grid, for eyeballing only).
+      try {
+        var gw = Math.ceil(W / STRIDE), gh = Math.ceil(H / STRIDE);
+        var cv = document.createElement('canvas');
+        cv.width = gw; cv.height = gh;
+        var ctx = cv.getContext('2d');
+        var img = ctx.createImageData(gw, gh);
+        var range = (maxH - minH) || 1;
+        for (var i = 0; i < samples.length; i++) {
+          var s = samples[i];
+          var v = (s.height == null) ? 0 : Math.round(255 * (s.height - minH) / range);
+          img.data[i * 4] = v; img.data[i * 4 + 1] = v; img.data[i * 4 + 2] = v; img.data[i * 4 + 3] = 255;
+        }
+        ctx.putImageData(img, 0, 0);
+        window.__HEIGHT_PNG__ = cv.toDataURL('image/png');
+      } catch (e) { window.__HEIGHT_PNG__ = null; }
+
+      captureDiag('before-done');
+      window.__STATUS__.diag = window.__DIAG__;
+      window.__STATUS__.frustumWidthFinal = viewer.camera.frustum.width;
+      window.__STATUS__.stage = 'done';
+      window.__DONE__ = true;
+    } catch (e) {
+      fail('PAGE_ERROR: ' + (e && e.stack ? e.stack : e));
+    }
+  }
+  init();
+})();
+</script>
+</body>
+</html>

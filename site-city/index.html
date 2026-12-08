@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Small Porterville — Whole City</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#fff;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#111;
+    -webkit-text-size-adjust:100%}
+  #viewer{position:fixed;inset:0;background:#fff}
+  #overlay{position:absolute;inset:0;pointer-events:none;z-index:3}
+  #tint{position:absolute;inset:0;pointer-events:none;z-index:2;transition:background .6s}
+  .card{position:absolute;z-index:5;background:rgba(20,20,22,.82);color:#f5f5f4;
+    border-radius:16px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    box-shadow:0 4px 24px rgba(0,0,0,.35)}
+  #title{top:14px;left:14px;max-width:min(78vw,430px);padding:14px 16px}
+  #title h1{margin:0;font-size:22px;font-weight:800}
+  #title p{margin:4px 0 0;font-size:13px;line-height:1.45;color:#d4d4d8}
+  #live{top:14px;right:14px;width:min(82vw,340px);padding:14px 16px;transition:opacity .25s,transform .25s}
+  #live.closed{opacity:0;transform:translateY(-8px);pointer-events:none;visibility:hidden}
+  #live .head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+  #live .head .t{font-weight:800;letter-spacing:.08em;font-size:14px}
+  #live .head .t .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22c55e;margin-right:7px}
+  #live .head .t .dot.stale{background:#f59e0b}
+  #live .when{font-size:12px;color:#a1a1aa}
+  #live-close{background:none;border:0;color:#d4d4d8;font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
+  #live .row{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid rgba(255,255,255,.14)}
+  #live .row .ic{font-size:20px;line-height:1.2}
+  #live .row .b{flex:1;font-size:14px;line-height:1.4}
+  #live .row .b .s{color:#a1a1aa;font-size:13px}
+  #live .foot{font-size:11.5px;color:#a1a1aa;line-height:1.5;padding-top:8px;border-top:1px solid rgba(255,255,255,.14)}
+  .switch{position:relative;width:44px;height:26px;flex:none;margin-top:2px;cursor:pointer}
+  .switch input{display:none}
+  .switch .tr{position:absolute;inset:0;background:#52525b;border-radius:999px;transition:.2s}
+  .switch .tr:before{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}
+  .switch input:checked + .tr{background:#22c55e}
+  .switch input:checked + .tr:before{transform:translateX(18px)}
+  #live-open{position:absolute;top:14px;right:14px;z-index:5;display:none;align-items:center;gap:7px;
+    background:rgba(20,20,22,.82);color:#f5f5f4;border:0;border-radius:999px;padding:9px 14px;
+    font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 4px 24px rgba(0,0,0,.35)}
+  #live-open.show{display:flex}
+  #live-open .dot{width:9px;height:9px;border-radius:50%;background:#22c55e}
+  #live-open .dot.stale{background:#f59e0b}
+  #compass{position:absolute;top:14px;right:14px;z-index:4;width:52px;height:52px;border-radius:50%;
+    background:rgba(20,20,22,.82);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    font-size:11px;font-weight:700;box-shadow:0 4px 24px rgba(0,0,0,.35)}
+  #compass .n{color:#4ade80;font-size:16px;line-height:1}
+  #live:not(.closed) ~ #compass{top:auto;bottom:170px}
+  #controls{position:absolute;right:14px;bottom:110px;z-index:5;display:flex;flex-direction:column;gap:10px}
+  #controls button{width:52px;height:52px;border-radius:14px;border:0;background:rgba(20,20,22,.82);color:#fff;
+    font-size:26px;cursor:pointer;box-shadow:0 4px 24px rgba(0,0,0,.35)}
+  #scale{position:absolute;left:14px;bottom:14px;z-index:5;max-width:min(78vw,430px);padding:12px 14px}
+  #scale .bar{height:3px;background:#f5f5f4;border:1px solid #111;margin:6px 0 4px;position:relative}
+  #scale .bar:before,#scale .bar:after{content:"";position:absolute;top:-5px;width:1px;height:11px;background:#f5f5f4}
+  #scale .bar:before{left:-1px}#scale .bar:after{right:-1px}
+  #scale .d{font-size:15px;font-weight:700}
+  #scale p{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:#d4d4d8}
+  #scale a{color:#d4d4d8}
+  .card-toggle{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;
+    border:0;background:rgba(128,128,128,.25);color:inherit;font-size:16px;line-height:1;
+    cursor:pointer;padding:0;opacity:.85}
+  .card-toggle:hover{opacity:1}
+  #title h1{padding-right:30px}
+  #title.collapsed{padding:10px 12px}
+  #title.collapsed h1{font-size:17px}
+  #title.collapsed p{display:none}
+  #scale .d{padding-right:30px}
+  #scale.collapsed{padding:8px 12px}
+  #scale.collapsed .bar,#scale.collapsed p{display:none}
+  @media (max-width:600px){
+    #title{max-width:calc(100vw - 150px)}
+    #title h1{font-size:19px}
+    #scale{max-width:calc(100vw - 90px)}
+  }
+  @media (prefers-color-scheme:light){
+    .card{background:rgba(255,255,255,.88);color:#111;box-shadow:0 4px 24px rgba(0,0,0,.18)}
+    #title p,#scale p{color:#52525b}
+    #live .row .b .s,#live .when,#live .foot{color:#71717a}
+    #live .row{border-top-color:rgba(0,0,0,.12)}
+    #live .foot{border-top-color:rgba(0,0,0,.12)}
+    #live-close{color:#52525b}
+    #scale .bar{background:#111;border-color:#fff}
+    #scale .bar:before,#scale .bar:after{background:#111}
+    #live-open,#compass,#controls button{background:rgba(255,255,255,.9);color:#111;box-shadow:0 4px 24px rgba(0,0,0,.18)}
+  }
+</style>
+</head>
+<body>
+<div id="viewer"></div>
+<div id="loading" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#666;font-size:15px;z-index:1;pointer-events:none">Loading map&hellip;</div>
+<div id="tint"></div>
+<canvas id="overlay"></canvas>
+
+<div class="card" id="title">
+  <h1>Small Porterville &mdash; Whole City</h1>
+  <button class="card-toggle" id="title-toggle" aria-label="Collapse title" aria-expanded="true">&minus;</button>
+  <p>Raw Google 3D look &mdash; the whole city, 12.7 km across. Drag to explore, scroll or pinch to zoom.</p>
+</div>
+
+<div class="card" id="live">
+  <div class="head">
+    <span class="t"><span class="dot" id="live-dot"></span>LIVE NOW</span>
+    <span><span class="when" id="live-when"></span>
+    <button id="live-close" aria-label="Close live panel">&times;</button></span>
+  </div>
+  <div class="row"><span class="ic">&#9729;</span><div class="b" id="wx-main">Loading weather&hellip;</div>
+    <label class="switch"><input type="checkbox" id="tgl-wx" checked><span class="tr"></span></label></div>
+  <div class="row"><span class="ic">&#9992;</span><div class="b" id="pl-main">Loading planes&hellip;</div>
+    <label class="switch"><input type="checkbox" id="tgl-pl" checked><span class="tr"></span></label></div>
+  <div class="row"><span class="ic">&#128663;</span><div class="b">Simulated traffic<div class="s">30 cars on the real streets, stopping at 26 lights</div></div>
+    <label class="switch"><input type="checkbox" id="tgl-tr" checked><span class="tr"></span></label></div>
+  <div class="foot">Weather: Open-Meteo &middot; Planes: ADS-B via adsb.lol, refreshed every 5 min &middot; Streets &amp; signals: OpenStreetMap</div>
+</div>
+<button id="live-open"><span class="dot" id="open-dot"></span>Live</button>
+
+<div id="compass"><span class="n">&#9650;</span>N</div>
+
+<div id="controls">
+  <button id="zin" aria-label="Zoom in">+</button>
+  <button id="zout" aria-label="Zoom out">&minus;</button>
+  <button id="zhome" aria-label="Reset view">&#8962;</button>
+</div>
+
+<div class="card" id="scale">
+  <button class="card-toggle" id="scale-toggle" aria-label="Collapse scale" aria-expanded="true">&minus;</button>
+  <div class="d" id="scale-d">2 km</div>
+  <div class="bar" id="scale-bar" style="width:120px"></div>
+  <p>Raw renders from Google 3D tiles of the real city &mdash; 702 views stitched into one map, 12.7 km across. <a href="/small-porterville/">Downtown illustrated map</a> &middot; <a href="/">Back to orlandochaidez.com</a></p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/openseadragon@5.0.1/build/openseadragon/openseadragon.min.js"></script>
+<script>
+(function(){
+"use strict";
+// City map geometry (from stitched-city-report.json + city-stitch.py):
+// stitch canvas 12700x12699 px at 1.0 px/m, ground E -7550.09..5150.06 m,
+// N -6649.99..6049.99 m relative to centre 36.0653,-119.0168.
+// city-map.jpg is that canvas downsampled to 8192x8191 (SX x, SY y).
+var E_MIN=-7550.09216, N_MAX=6049.9943, SX=8192/12700, SY=8191/12699;
+var PPM=8192/12700; // image px per ground metre (x)
+var CLAT=36.0653, CLON=-119.0168;
+function llToPx(lat,lon){
+  var E=(lon-CLON)*89800, N=(lat-CLAT)*111000;
+  return [(E-E_MIN)*SX, (N_MAX-N)*SY];
+}
+var viewer=OpenSeadragon({
+  id:"viewer", prefixUrl:"", tileSources:"dzi/city.dzi",
+  showNavigator:false, showZoomControl:false, showHomeControl:false, showFullPageControl:false,
+  showRotationControl:false, showSequenceControl:false,
+  minZoomLevel:0.5, maxZoomLevel:12, visibilityRatio:0.6, constrainDuringPan:true,
+  gestureSettingsMouse:{clickToZoom:false}, gestureSettingsTouch:{clickToZoom:false}
+});
+var canvas=document.getElementById("overlay"), ctx=canvas.getContext("2d");
+function sizeCanvas(){
+  var r=viewer.element.getBoundingClientRect();
+  canvas.width=r.width*devicePixelRatio; canvas.height=r.height*devicePixelRatio;
+  canvas.style.width=r.width+"px"; canvas.style.height=r.height+"px";
+}
+function imgToScreen(x,y){
+  var v=viewer.viewport.imageToViewportCoordinates(x,y);
+  var p=viewer.viewport.viewportToViewerElementCoordinates(v);
+  return [p.x*devicePixelRatio, p.y*devicePixelRatio];
+}
+function pxPerM(){
+  // Visible image width from the viewport's CURRENT bounds: OSD viewport
+  // coordinates are content-normalized, so viewportToImageCoordinates of
+  // two fixed points is zoom-invariant (always the full image width) and
+  // must NOT be used here. getBounds(true) width is the fraction of the
+  // image currently visible across the viewport.
+  var b=viewer.viewport.getBounds(true);
+  var imgPerViewport=b.width*viewer.world.getItemAt(0).getContentSize().x; // image px per full viewport width
+  return (viewer.element.clientWidth/imgPerViewport)*PPM; // screen px per metre
+}
+
+/* ---------- state ---------- */
+var showWx=true, showPl=true, showTr=true;
+var wx=null, planes=[], planesFix=0, planesAt=null;
+var routes=[], signals=[];
+var cars=[];
+fetch("traffic.json").then(function(r){return r.json()}).then(function(j){
+  routes=j.routes||[]; signals=j.signals||[];
+  for(var i=0;i<30;i++) cars.push(spawnCar());
+});
+// Traffic distances/speeds below are in city-map.jpg image px.
+// Downtown values were in 3040px-image px at 1.6 px/m; city is 0.645 px/m,
+// so the metre values are multiplied by PPM/1.6 = 0.40315.
+var PXF=PPM/1.6;
+function routeLen(pts){var L=0;for(var i=1;i<pts.length;i++){L+=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1])}return L}
+function pointAt(pts,d){
+  for(var i=1;i<pts.length;i++){
+    var seg=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);
+    if(d<=seg){var t=d/seg;return [pts[i-1][0]+(pts[i][0]-pts[i-1][0])*t, pts[i-1][1]+(pts[i][1]-pts[i-1][1])*t, Math.atan2(pts[i][1]-pts[i-1][1],pts[i][0]-pts[i-1][0])]}
+    d-=seg;
+  }
+  var n=pts.length; return [pts[n-1][0],pts[n-1][1],0];
+}
+function spawnCar(){
+  var r=routes[Math.floor(Math.random()*routes.length)];
+  return {route:r, len:routeLen(r.pts), d:Math.random()*routeLen(r.pts), speed:(11+Math.random()*5)*PXF};
+}
+function signalState(sig, now){
+  // 60s cycle, offset by position so neighbouring lights differ
+  var ph=((now/1000)+(sig[0]+sig[1])/37)%60;
+  return ph<27?"green":(ph<30?"yellow":"red");
+}
+function stepCars(dt, now){
+  for(var i=0;i<cars.length;i++){
+    var c=cars[i], go=true;
+    var p=pointAt(c.route.pts, c.d+18*PXF);
+    for(var s=0;s<signals.length;s++){
+      var sg=signals[s];
+      if(Math.hypot(sg[0]-p[0],sg[1]-p[1])<26*PXF && signalState(sg,now)!=="green"){go=false;break}
+    }
+    if(go){
+      // keep distance from the car ahead on the same route
+      for(var j=0;j<cars.length;j++){
+        if(i!==j && cars[j].route===c.route && cars[j].d>c.d && cars[j].d-c.d<22*PXF){go=false;break}
+      }
+    }
+    if(go) c.d+=c.speed*dt;
+    if(c.d>=c.len){var nc=spawnCar(); c.route=nc.route; c.len=nc.len; c.d=0; c.speed=nc.speed}
+  }
+}
+
+/* ---------- weather ---------- */
+var tint=document.getElementById("tint");
+function wxCode(c){
+  return {0:"Clear",1:"Mostly clear",2:"Partly cloudy",3:"Overcast",45:"Foggy",48:"Foggy",
+    51:"Light drizzle",53:"Drizzle",55:"Drizzle",61:"Light rain",63:"Rain",65:"Heavy rain",
+    71:"Light snow",73:"Snow",75:"Heavy snow",80:"Showers",81:"Showers",82:"Heavy showers",
+    95:"Thunderstorms"}[c]||"Cloudy";
+}
+function fmtTime(iso){var d=new Date(iso);var h=d.getHours(),m=("0"+d.getMinutes()).slice(-2);var ap=h>=12?"PM":"AM";h=h%12||12;return h+":"+m+" "+ap}
+function fetchWx(){
+  fetch("https://api.open-meteo.com/v1/forecast?latitude=36.0653&longitude=-119.0168&current=temperature_2m,relative_humidity_2m,weather_code,cloud_cover,wind_speed_10m,wind_direction_10m,is_day&daily=sunrise,sunset&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FLos_Angeles&forecast_days=1")
+  .then(function(r){return r.json()}).then(function(j){
+    wx=j; var c=j.current;
+    document.getElementById("wx-main").innerHTML=
+      Math.round(c.temperature_2m)+"&deg;F &middot; "+wxCode(c.weather_code)+
+      "<div class='s'>Wind "+Math.round(c.wind_speed_10m)+" mph &middot; Humidity "+c.relative_humidity_2m+"% &middot; Sunset "+fmtTime(j.daily.sunset[0])+"</div>";
+    document.getElementById("live-when").textContent="Weather "+fmtTime(c.time);
+    var sr=new Date(j.daily.sunrise[0]), ss=new Date(j.daily.sunset[0]), now=new Date();
+    var golden=Math.abs(now-ss)<45*60000||Math.abs(now-sr)<45*60000;
+    if(!c.is_day) tint.style.background="rgba(8,12,38,0.34)";
+    else if(golden) tint.style.background="rgba(255,170,60,0.12)";
+    else if(c.cloud_cover>=80) tint.style.background="rgba(90,100,125,0.16)";
+    else tint.style.background="transparent";
+  }).catch(function(){
+    document.getElementById("wx-main").textContent="Weather unavailable — retrying…";
+    setTimeout(fetchWx,5000);
+  });
+}
+
+/* ---------- planes ---------- */
+var PLANES_URL="https://raw.githubusercontent.com/orlandochaidez/small-porterville-planes-proxy/main/planes.json";
+function fetchPlanes(){
+  fetch(PLANES_URL).then(function(r){return r.json()}).then(function(j){
+    planes=(j.ac||[]).filter(function(a){return a.lat!=null&&a.lon!=null});
+    planesFix=j.now? (j.now>1e12? j.now : j.now*1000) : (j.fetched_at? Date.parse(j.fetched_at): Date.now());
+    planesAt=new Date(planesFix);
+    renderPlanesPanel();
+  }).catch(function(){});
+}
+function planePos(a, now){
+  var age=Math.min(Math.max((now-planesFix)/1000,0),600);
+  var v=(a.gs||0)*0.51444, tr=(a.track||0)*Math.PI/180;
+  var lat=a.lat+ (v*age*Math.cos(tr))/111000;
+  var lon=a.lon+ (v*age*Math.sin(tr))/89800;
+  return llToPx(lat,lon);
+}
+function haversineMi(lat1,lon1,lat2,lon2){
+  var dLa=(lat2-lat1)*Math.PI/180, dLo=(lon2-lon1)*Math.PI/180;
+  var h=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLo/2)*Math.sin(dLo/2);
+  return 3959*2*Math.asin(Math.sqrt(h));
+}
+function renderPlanesPanel(){
+  var el=document.getElementById("pl-main");
+  if(!planes.length){el.innerHTML="No planes within 25 mi<div class='s'>ADS-B feed, refreshed every 5 min</div>";return}
+  var best=null,bd=1e9;
+  planes.forEach(function(a){var d=haversineMi(CLAT,CLON,a.lat,a.lon);if(d<bd){bd=d;best=a}});
+  var ageMin=planesAt? Math.round((Date.now()-planesAt.getTime())/60000):null;
+  var stale=ageMin!=null&&ageMin>12;
+  var dir=["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW"][Math.round(((best.track||0)%360)/22.5)%16];
+  el.innerHTML=planes.length+" planes within 25 mi<div class='s'>Nearest: "+(best.flight||best.hex||"").trim()+
+    ", "+bd.toFixed(1)+" mi "+dir+" at "+(best.alt_baro?best.alt_baro.toLocaleString():"?")+" ft &middot; "+
+    (stale?"feed delayed &mdash; last update ":"updated ")+fmtTime(planesAt)+"</div>";
+  document.getElementById("live-dot").className="dot"+(stale?" stale":"");
+  document.getElementById("open-dot").className="dot"+(stale?" stale":"");
+}
+
+/* ---------- draw ---------- */
+var lastT=performance.now();
+function draw(now){
+  var dt=Math.min((now-lastT)/1000,0.1); lastT=now;
+  sizeCanvas();
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.save(); ctx.scale(devicePixelRatio,devicePixelRatio);
+  var zoom=viewer.viewport.getZoom(true);
+  if(showTr&&routes.length){
+    stepCars(dt,now);
+    cars.forEach(function(c){
+      var p=pointAt(c.route.pts,c.d), s=imgToScreen(p[0],p[1]);
+      var w=canvas.width, h=canvas.height; // device px, matching imgToScreen()
+      if(s[0]<-20||s[1]<-20||s[0]>w+20||s[1]>h+20) return;
+      ctx.save(); ctx.translate(s[0]/devicePixelRatio,s[1]/devicePixelRatio);
+      ctx.rotate(p[2]);
+      ctx.fillStyle="#f8fafc"; ctx.strokeStyle="rgba(0,0,0,.45)"; ctx.lineWidth=1;
+      var L=Math.max(5,3.2*zoom*0.9), W=Math.max(2.4,1.6*zoom*0.9);
+      ctx.beginPath(); ctx.roundRect(-L/2,-W/2,L,W,1.5); ctx.fill(); ctx.stroke(); ctx.restore();
+    });
+  }
+  if(showPl){
+    planes.forEach(function(a){
+      var p=planePos(a,now), s=imgToScreen(p[0],p[1]);
+      var w=canvas.width, h=canvas.height; // device px, matching imgToScreen()
+      if(s[0]<-30||s[1]<-30||s[0]>w+30||s[1]>h+30) return;
+      var sc=Math.max(0.7,Math.min(2.2,zoom*0.9));
+      var sh=Math.min(14,(a.alt_baro||0)/3000)*sc;
+      ctx.save(); ctx.translate(s[0]/devicePixelRatio+sh,s[1]/devicePixelRatio+sh*0.5);
+      ctx.rotate(((a.track||0)-90)*Math.PI/180);
+      ctx.fillStyle="rgba(0,0,0,.25)";
+      ctx.beginPath(); ctx.moveTo(10*sc,0); ctx.lineTo(-7*sc,6*sc); ctx.lineTo(-4*sc,0); ctx.lineTo(-7*sc,-6*sc); ctx.closePath(); ctx.fill();
+      ctx.restore();
+      ctx.save(); ctx.translate(s[0]/devicePixelRatio,s[1]/devicePixelRatio);
+      ctx.rotate(((a.track||0)-90)*Math.PI/180);
+      ctx.fillStyle="#0ea5e9"; ctx.strokeStyle="#fff"; ctx.lineWidth=1;
+      ctx.beginPath(); ctx.moveTo(10*sc,0); ctx.lineTo(-7*sc,6*sc); ctx.lineTo(-4*sc,0); ctx.lineTo(-7*sc,-6*sc); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.restore();
+    });
+  }
+  ctx.restore();
+  updateScale();
+  requestAnimationFrame(draw);
+}
+var SCALE_STEPS=[5,10,20,50,100,200,500,1000,2000,5000];
+function updateScale(){
+  var ppm=pxPerM();
+  var target=120/ppm, best=SCALE_STEPS[0];
+  SCALE_STEPS.forEach(function(s){if(Math.abs(s-target)<Math.abs(best-target))best=s});
+  document.getElementById("scale-d").textContent=best>=1000?(best/1000)+" km":best+" m";
+  document.getElementById("scale-bar").style.width=Math.round(best*ppm)+"px";
+}
+
+/* ---------- panel ---------- */
+var live=document.getElementById("live"), openBtn=document.getElementById("live-open");
+function setPanel(open){
+  live.classList.toggle("closed",!open);
+  openBtn.classList.toggle("show",!open);
+}
+document.getElementById("live-close").addEventListener("click",function(){setPanel(false)});
+openBtn.addEventListener("click",function(){setPanel(true)});
+var downX=0,downY=0,downT=0;
+viewer.element.addEventListener("pointerdown",function(e){downX=e.clientX;downY=e.clientY;downT=Date.now()});
+viewer.element.addEventListener("pointerup",function(e){
+  if(Math.hypot(e.clientX-downX,e.clientY-downY)<8&&Date.now()-downT<500&&!live.classList.contains("closed")) setPanel(false);
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")setPanel(false)});
+document.getElementById("tgl-wx").addEventListener("change",function(e){showWx=e.target.checked;tint.style.background=showWx?(tint.style.background):"transparent";if(showWx)fetchWx()});
+document.getElementById("tgl-pl").addEventListener("change",function(e){showPl=e.target.checked});
+document.getElementById("tgl-tr").addEventListener("change",function(e){showTr=e.target.checked});
+document.getElementById("zin").addEventListener("click",function(){viewer.viewport.zoomBy(1.4)});
+document.getElementById("zout").addEventListener("click",function(){viewer.viewport.zoomBy(0.7)});
+document.getElementById("zhome").addEventListener("click",function(){viewer.viewport.goHome()});
+
+
+/* ---------- collapsible cards ---------- */
+function wireCollapse(btnId, cardId, label){
+  var b=document.getElementById(btnId), c=document.getElementById(cardId);
+  b.addEventListener("click",function(e){
+    e.stopPropagation();
+    var closed=c.classList.toggle("collapsed");
+    b.textContent=closed?"+":"\u2212";
+    b.setAttribute("aria-expanded",String(!closed));
+    b.setAttribute("aria-label",(closed?"Expand ":"Collapse ")+label);
+  });
+}
+wireCollapse("title-toggle","title","title");
+wireCollapse("scale-toggle","scale","scale");
+
+fetchWx(); fetchPlanes();
+setInterval(fetchWx,15*60*1000);
+setInterval(fetchPlanes,60*1000);
+setInterval(renderPlanesPanel,30*1000);
+viewer.addHandler("open",function(){var l=document.getElementById("loading");if(l)l.remove();requestAnimationFrame(draw)});
+viewer.addHandler("open-failed",function(){document.getElementById("title").insertAdjacentHTML("beforeend","<p>Map image failed to load.</p>")});
+})();
+</script>
+</body>
+</html>

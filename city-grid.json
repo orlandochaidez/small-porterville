@@ -1,0 +1,4951 @@
+{
+  "centre": {
+    "lat": 36.0653,
+    "lon": -119.0168
+  },
+  "spacing_m": 300,
+  "lat_step": 0.0027027,
+  "lon_step": 0.0033408,
+  "boundary_relation": 114483,
+  "buffer_m": 150,
+  "tiles": [
+    {
+      "row": -21,
+      "col": -24,
+      "lat": 36.0085433,
+      "lon": -119.0969792,
+      "inside_boundary": true
+    },
+    {
+      "row": -21,
+      "col": -23,
+      "lat": 36.0085433,
+      "lon": -119.0936384,
+      "inside_boundary": true
+    },
+    {
+      "row": -21,
+      "col": -22,
+      "lat": 36.0085433,
+      "lon": -119.0902976,
+      "inside_boundary": true
+    },
+    {
+      "row": -21,
+      "col": -21,
+      "lat": 36.0085433,
+      "lon": -119.0869568,
+      "inside_boundary": true
+    },
+    {
+      "row": -21,
+      "col": -20,
+      "lat": 36.0085433,
+      "lon": -119.083616,
+      "inside_boundary": true
+    },
+    {
+      "row": -21,
+      "col": -19,
+      "lat": 36.0085433,
+      "lon": -119.0802752,
+      "inside_boundary": true
+    },
+    {
+      "row": -20,
+      "col": -24,
+      "lat": 36.011246,
+      "lon": -119.0969792,
+      "inside_boundary": true
+    },
+    {
+      "row": -20,
+      "col": -23,
+      "lat": 36.011246,
+      "lon": -119.0936384,
+      "inside_boundary": true
+    },
+    {
+      "row": -20,
+      "col": -22,
+      "lat": 36.011246,
+      "lon": -119.0902976,
+      "inside_boundary": true
+    },
+    {
+      "row": -20,
+      "col": -21,
+      "lat": 36.011246,
+      "lon": -119.0869568,
+      "inside_boundary": true
+    },
+    {
+      "row": -20,
+      "col": -20,
+      "lat": 36.011246,
+      "lon": -119.083616,
+      "inside_boundary": true
+    },
+    {
+      "row": -20,
+      "col": -19,
+      "lat": 36.011246,
+      "lon": -119.0802752,
+      "inside_boundary": true
+    },
+    {
+      "row": -19,
+      "col": -24,
+      "lat": 36.0139487,
+      "lon": -119.0969792,
+      "inside_boundary": true
+    },
+    {
+      "row": -19,
+      "col": -23,
+      "lat": 36.0139487,
+      "lon": -119.0936384,
+      "inside_boundary": true
+    },
+    {
+      "row": -19,
+      "col": -22,
+      "lat": 36.0139487,
+      "lon": -119.0902976,
+      "inside_boundary": true
+    },
+    {
+      "row": -19,
+      "col": -21,
+      "lat": 36.0139487,
+      "lon": -119.0869568,
+      "inside_boundary": true
+    },
+    {
+      "row": -19,
+      "col": -20,
+      "lat": 36.0139487,
+      "lon": -119.083616,
+      "inside_boundary": true
+    },
+    {
+      "row": -19,
+      "col": -19,
+      "lat": 36.0139487,
+      "lon": -119.0802752,
+      "inside_boundary": true
+    },
+    {
+      "row": -18,
+      "col": -24,
+      "lat": 36.0166514,
+      "lon": -119.0969792,
+      "inside_boundary": true
+    },
+    {
+      "row": -18,
+      "col": -23,
+      "lat": 36.0166514,
+      "lon": -119.0936384,
+      "inside_boundary": true
+    },
+    {
+      "row": -18,
+      "col": -22,
+      "lat": 36.0166514,
+      "lon": -119.0902976,
+      "inside_boundary": false
+    },
+    {
+      "row": -17,
+      "col": -24,
+      "lat": 36.0193541,
+      "lon": -119.0969792,
+      "inside_boundary": false
+    },
+    {
+      "row": -17,
+      "col": -11,
+      "lat": 36.0193541,
+      "lon": -119.0535488,
+      "inside_boundary": false
+    },
+    {
+      "row": -17,
+      "col": -10,
+      "lat": 36.0193541,
+      "lon": -119.050208,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -24,
+      "lat": 36.0220568,
+      "lon": -119.0969792,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -23,
+      "lat": 36.0220568,
+      "lon": -119.0936384,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -22,
+      "lat": 36.0220568,
+      "lon": -119.0902976,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -18,
+      "lat": 36.0220568,
+      "lon": -119.0769344,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -17,
+      "lat": 36.0220568,
+      "lon": -119.0735936,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -16,
+      "lat": 36.0220568,
+      "lon": -119.0702528,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -15,
+      "lat": 36.0220568,
+      "lon": -119.066912,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -14,
+      "lat": 36.0220568,
+      "lon": -119.0635712,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -13,
+      "lat": 36.0220568,
+      "lon": -119.0602304,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -12,
+      "lat": 36.0220568,
+      "lon": -119.0568896,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -11,
+      "lat": 36.0220568,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": -16,
+      "col": -10,
+      "lat": 36.0220568,
+      "lon": -119.050208,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -9,
+      "lat": 36.0220568,
+      "lon": -119.0468672,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -8,
+      "lat": 36.0220568,
+      "lon": -119.0435264,
+      "inside_boundary": false
+    },
+    {
+      "row": -16,
+      "col": -7,
+      "lat": 36.0220568,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -24,
+      "lat": 36.0247595,
+      "lon": -119.0969792,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -23,
+      "lat": 36.0247595,
+      "lon": -119.0936384,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -22,
+      "lat": 36.0247595,
+      "lon": -119.0902976,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -20,
+      "lat": 36.0247595,
+      "lon": -119.083616,
+      "inside_boundary": false
+    },
+    {
+      "row": -15,
+      "col": -19,
+      "lat": 36.0247595,
+      "lon": -119.0802752,
+      "inside_boundary": false
+    },
+    {
+      "row": -15,
+      "col": -18,
+      "lat": 36.0247595,
+      "lon": -119.0769344,
+      "inside_boundary": false
+    },
+    {
+      "row": -15,
+      "col": -17,
+      "lat": 36.0247595,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -16,
+      "lat": 36.0247595,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -15,
+      "lat": 36.0247595,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -14,
+      "lat": 36.0247595,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -13,
+      "lat": 36.0247595,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -12,
+      "lat": 36.0247595,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -11,
+      "lat": 36.0247595,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": -15,
+      "col": -10,
+      "lat": 36.0247595,
+      "lon": -119.050208,
+      "inside_boundary": false
+    },
+    {
+      "row": -15,
+      "col": -7,
+      "lat": 36.0247595,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": -14,
+      "col": -24,
+      "lat": 36.0274622,
+      "lon": -119.0969792,
+      "inside_boundary": false
+    },
+    {
+      "row": -14,
+      "col": -23,
+      "lat": 36.0274622,
+      "lon": -119.0936384,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -22,
+      "lat": 36.0274622,
+      "lon": -119.0902976,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -20,
+      "lat": 36.0274622,
+      "lon": -119.083616,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -19,
+      "lat": 36.0274622,
+      "lon": -119.0802752,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -18,
+      "lat": 36.0274622,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -17,
+      "lat": 36.0274622,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -16,
+      "lat": 36.0274622,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -15,
+      "lat": 36.0274622,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -14,
+      "lat": 36.0274622,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -13,
+      "lat": 36.0274622,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -12,
+      "lat": 36.0274622,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -11,
+      "lat": 36.0274622,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -10,
+      "lat": 36.0274622,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": -14,
+      "col": -7,
+      "lat": 36.0274622,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": -13,
+      "col": -24,
+      "lat": 36.0301649,
+      "lon": -119.0969792,
+      "inside_boundary": false
+    },
+    {
+      "row": -13,
+      "col": -23,
+      "lat": 36.0301649,
+      "lon": -119.0936384,
+      "inside_boundary": false
+    },
+    {
+      "row": -13,
+      "col": -22,
+      "lat": 36.0301649,
+      "lon": -119.0902976,
+      "inside_boundary": false
+    },
+    {
+      "row": -13,
+      "col": -20,
+      "lat": 36.0301649,
+      "lon": -119.083616,
+      "inside_boundary": false
+    },
+    {
+      "row": -13,
+      "col": -19,
+      "lat": 36.0301649,
+      "lon": -119.0802752,
+      "inside_boundary": false
+    },
+    {
+      "row": -13,
+      "col": -18,
+      "lat": 36.0301649,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": -13,
+      "col": -17,
+      "lat": 36.0301649,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": -13,
+      "col": -16,
+      "lat": 36.0301649,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": -13,
+      "col": -15,
+      "lat": 36.0301649,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": -13,
+      "col": -14,
+      "lat": 36.0301649,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": -13,
+      "col": -13,
+      "lat": 36.0301649,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": -13,
+      "col": -12,
+      "lat": 36.0301649,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": -13,
+      "col": -11,
+      "lat": 36.0301649,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": -13,
+      "col": -10,
+      "lat": 36.0301649,
+      "lon": -119.050208,
+      "inside_boundary": false
+    },
+    {
+      "row": -13,
+      "col": -8,
+      "lat": 36.0301649,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": -13,
+      "col": -7,
+      "lat": 36.0301649,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -19,
+      "lat": 36.0328676,
+      "lon": -119.0802752,
+      "inside_boundary": false
+    },
+    {
+      "row": -12,
+      "col": -18,
+      "lat": 36.0328676,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -17,
+      "lat": 36.0328676,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -16,
+      "lat": 36.0328676,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -15,
+      "lat": 36.0328676,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -14,
+      "lat": 36.0328676,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -13,
+      "lat": 36.0328676,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -12,
+      "lat": 36.0328676,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -11,
+      "lat": 36.0328676,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -8,
+      "lat": 36.0328676,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": -7,
+      "lat": 36.0328676,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": -12,
+      "col": 8,
+      "lat": 36.0328676,
+      "lon": -118.9900736,
+      "inside_boundary": false
+    },
+    {
+      "row": -12,
+      "col": 9,
+      "lat": 36.0328676,
+      "lon": -118.9867328,
+      "inside_boundary": false
+    },
+    {
+      "row": -12,
+      "col": 10,
+      "lat": 36.0328676,
+      "lon": -118.983392,
+      "inside_boundary": false
+    },
+    {
+      "row": -12,
+      "col": 11,
+      "lat": 36.0328676,
+      "lon": -118.9800512,
+      "inside_boundary": false
+    },
+    {
+      "row": -12,
+      "col": 12,
+      "lat": 36.0328676,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": -11,
+      "col": -19,
+      "lat": 36.0355703,
+      "lon": -119.0802752,
+      "inside_boundary": false
+    },
+    {
+      "row": -11,
+      "col": -18,
+      "lat": 36.0355703,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": -17,
+      "lat": 36.0355703,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": -16,
+      "lat": 36.0355703,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": -15,
+      "lat": 36.0355703,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": -14,
+      "lat": 36.0355703,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": -13,
+      "lat": 36.0355703,
+      "lon": -119.0602304,
+      "inside_boundary": false
+    },
+    {
+      "row": -11,
+      "col": -12,
+      "lat": 36.0355703,
+      "lon": -119.0568896,
+      "inside_boundary": false
+    },
+    {
+      "row": -11,
+      "col": -11,
+      "lat": 36.0355703,
+      "lon": -119.0535488,
+      "inside_boundary": false
+    },
+    {
+      "row": -11,
+      "col": -8,
+      "lat": 36.0355703,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": -7,
+      "lat": 36.0355703,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": 8,
+      "lat": 36.0355703,
+      "lon": -118.9900736,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": 9,
+      "lat": 36.0355703,
+      "lon": -118.9867328,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": 10,
+      "lat": 36.0355703,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": 11,
+      "lat": 36.0355703,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": -11,
+      "col": 12,
+      "lat": 36.0355703,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": -10,
+      "col": -19,
+      "lat": 36.038273,
+      "lon": -119.0802752,
+      "inside_boundary": false
+    },
+    {
+      "row": -10,
+      "col": -18,
+      "lat": 36.038273,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": -17,
+      "lat": 36.038273,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": -16,
+      "lat": 36.038273,
+      "lon": -119.0702528,
+      "inside_boundary": false
+    },
+    {
+      "row": -10,
+      "col": -14,
+      "lat": 36.038273,
+      "lon": -119.0635712,
+      "inside_boundary": false
+    },
+    {
+      "row": -10,
+      "col": -13,
+      "lat": 36.038273,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": -12,
+      "lat": 36.038273,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": -11,
+      "lat": 36.038273,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": -8,
+      "lat": 36.038273,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": -7,
+      "lat": 36.038273,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": 8,
+      "lat": 36.038273,
+      "lon": -118.9900736,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": 9,
+      "lat": 36.038273,
+      "lon": -118.9867328,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": 10,
+      "lat": 36.038273,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": 11,
+      "lat": 36.038273,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": -10,
+      "col": 12,
+      "lat": 36.038273,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": -9,
+      "col": -19,
+      "lat": 36.0409757,
+      "lon": -119.0802752,
+      "inside_boundary": false
+    },
+    {
+      "row": -9,
+      "col": -18,
+      "lat": 36.0409757,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": -17,
+      "lat": 36.0409757,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": -16,
+      "lat": 36.0409757,
+      "lon": -119.0702528,
+      "inside_boundary": false
+    },
+    {
+      "row": -9,
+      "col": -8,
+      "lat": 36.0409757,
+      "lon": -119.0435264,
+      "inside_boundary": false
+    },
+    {
+      "row": -9,
+      "col": -7,
+      "lat": 36.0409757,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": -9,
+      "col": -6,
+      "lat": 36.0409757,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": -5,
+      "lat": 36.0409757,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": -4,
+      "lat": 36.0409757,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": -3,
+      "lat": 36.0409757,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": -2,
+      "lat": 36.0409757,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": -1,
+      "lat": 36.0409757,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": 0,
+      "lat": 36.0409757,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": 1,
+      "lat": 36.0409757,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": 2,
+      "lat": 36.0409757,
+      "lon": -119.0101184,
+      "inside_boundary": false
+    },
+    {
+      "row": -9,
+      "col": 8,
+      "lat": 36.0409757,
+      "lon": -118.9900736,
+      "inside_boundary": false
+    },
+    {
+      "row": -9,
+      "col": 9,
+      "lat": 36.0409757,
+      "lon": -118.9867328,
+      "inside_boundary": false
+    },
+    {
+      "row": -9,
+      "col": 10,
+      "lat": 36.0409757,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": 11,
+      "lat": 36.0409757,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": -9,
+      "col": 12,
+      "lat": 36.0409757,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": -8,
+      "col": -19,
+      "lat": 36.0436784,
+      "lon": -119.0802752,
+      "inside_boundary": false
+    },
+    {
+      "row": -8,
+      "col": -18,
+      "lat": 36.0436784,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": -17,
+      "lat": 36.0436784,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": -16,
+      "lat": 36.0436784,
+      "lon": -119.0702528,
+      "inside_boundary": false
+    },
+    {
+      "row": -8,
+      "col": -7,
+      "lat": 36.0436784,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": -8,
+      "col": -6,
+      "lat": 36.0436784,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": -5,
+      "lat": 36.0436784,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": -4,
+      "lat": 36.0436784,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": -3,
+      "lat": 36.0436784,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": -2,
+      "lat": 36.0436784,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": -1,
+      "lat": 36.0436784,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": 0,
+      "lat": 36.0436784,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": 1,
+      "lat": 36.0436784,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": 2,
+      "lat": 36.0436784,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": 3,
+      "lat": 36.0436784,
+      "lon": -119.0067776,
+      "inside_boundary": false
+    },
+    {
+      "row": -8,
+      "col": 8,
+      "lat": 36.0436784,
+      "lon": -118.9900736,
+      "inside_boundary": false
+    },
+    {
+      "row": -8,
+      "col": 9,
+      "lat": 36.0436784,
+      "lon": -118.9867328,
+      "inside_boundary": false
+    },
+    {
+      "row": -8,
+      "col": 10,
+      "lat": 36.0436784,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": 11,
+      "lat": 36.0436784,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": -8,
+      "col": 12,
+      "lat": 36.0436784,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": -8,
+      "col": 13,
+      "lat": 36.0436784,
+      "lon": -118.9733696,
+      "inside_boundary": false
+    },
+    {
+      "row": -8,
+      "col": 14,
+      "lat": 36.0436784,
+      "lon": -118.9700288,
+      "inside_boundary": false
+    },
+    {
+      "row": -7,
+      "col": -7,
+      "lat": 36.0463811,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": -7,
+      "col": -6,
+      "lat": 36.0463811,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": -5,
+      "lat": 36.0463811,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": -4,
+      "lat": 36.0463811,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": -3,
+      "lat": 36.0463811,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": -2,
+      "lat": 36.0463811,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": -1,
+      "lat": 36.0463811,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 0,
+      "lat": 36.0463811,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 1,
+      "lat": 36.0463811,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 2,
+      "lat": 36.0463811,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 3,
+      "lat": 36.0463811,
+      "lon": -119.0067776,
+      "inside_boundary": false
+    },
+    {
+      "row": -7,
+      "col": 8,
+      "lat": 36.0463811,
+      "lon": -118.9900736,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 9,
+      "lat": 36.0463811,
+      "lon": -118.9867328,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 10,
+      "lat": 36.0463811,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 11,
+      "lat": 36.0463811,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 12,
+      "lat": 36.0463811,
+      "lon": -118.9767104,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 13,
+      "lat": 36.0463811,
+      "lon": -118.9733696,
+      "inside_boundary": true
+    },
+    {
+      "row": -7,
+      "col": 14,
+      "lat": 36.0463811,
+      "lon": -118.9700288,
+      "inside_boundary": false
+    },
+    {
+      "row": -6,
+      "col": -8,
+      "lat": 36.0490838,
+      "lon": -119.0435264,
+      "inside_boundary": false
+    },
+    {
+      "row": -6,
+      "col": -7,
+      "lat": 36.0490838,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": -6,
+      "col": -6,
+      "lat": 36.0490838,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": -5,
+      "lat": 36.0490838,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": -4,
+      "lat": 36.0490838,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": -3,
+      "lat": 36.0490838,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": -2,
+      "lat": 36.0490838,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": -1,
+      "lat": 36.0490838,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 0,
+      "lat": 36.0490838,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 1,
+      "lat": 36.0490838,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 2,
+      "lat": 36.0490838,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 3,
+      "lat": 36.0490838,
+      "lon": -119.0067776,
+      "inside_boundary": false
+    },
+    {
+      "row": -6,
+      "col": 4,
+      "lat": 36.0490838,
+      "lon": -119.0034368,
+      "inside_boundary": false
+    },
+    {
+      "row": -6,
+      "col": 5,
+      "lat": 36.0490838,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 6,
+      "lat": 36.0490838,
+      "lon": -118.9967552,
+      "inside_boundary": false
+    },
+    {
+      "row": -6,
+      "col": 8,
+      "lat": 36.0490838,
+      "lon": -118.9900736,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 9,
+      "lat": 36.0490838,
+      "lon": -118.9867328,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 10,
+      "lat": 36.0490838,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 11,
+      "lat": 36.0490838,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 12,
+      "lat": 36.0490838,
+      "lon": -118.9767104,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 13,
+      "lat": 36.0490838,
+      "lon": -118.9733696,
+      "inside_boundary": true
+    },
+    {
+      "row": -6,
+      "col": 14,
+      "lat": 36.0490838,
+      "lon": -118.9700288,
+      "inside_boundary": false
+    },
+    {
+      "row": -5,
+      "col": -8,
+      "lat": 36.0517865,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": -7,
+      "lat": 36.0517865,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": -6,
+      "lat": 36.0517865,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": -5,
+      "lat": 36.0517865,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": -4,
+      "lat": 36.0517865,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": -3,
+      "lat": 36.0517865,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": -2,
+      "lat": 36.0517865,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": -1,
+      "lat": 36.0517865,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 0,
+      "lat": 36.0517865,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 1,
+      "lat": 36.0517865,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 2,
+      "lat": 36.0517865,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 3,
+      "lat": 36.0517865,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 4,
+      "lat": 36.0517865,
+      "lon": -119.0034368,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 5,
+      "lat": 36.0517865,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 6,
+      "lat": 36.0517865,
+      "lon": -118.9967552,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 7,
+      "lat": 36.0517865,
+      "lon": -118.9934144,
+      "inside_boundary": false
+    },
+    {
+      "row": -5,
+      "col": 8,
+      "lat": 36.0517865,
+      "lon": -118.9900736,
+      "inside_boundary": false
+    },
+    {
+      "row": -5,
+      "col": 9,
+      "lat": 36.0517865,
+      "lon": -118.9867328,
+      "inside_boundary": false
+    },
+    {
+      "row": -5,
+      "col": 10,
+      "lat": 36.0517865,
+      "lon": -118.983392,
+      "inside_boundary": false
+    },
+    {
+      "row": -5,
+      "col": 11,
+      "lat": 36.0517865,
+      "lon": -118.9800512,
+      "inside_boundary": false
+    },
+    {
+      "row": -5,
+      "col": 12,
+      "lat": 36.0517865,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": -5,
+      "col": 13,
+      "lat": 36.0517865,
+      "lon": -118.9733696,
+      "inside_boundary": false
+    },
+    {
+      "row": -5,
+      "col": 14,
+      "lat": 36.0517865,
+      "lon": -118.9700288,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 15,
+      "lat": 36.0517865,
+      "lon": -118.966688,
+      "inside_boundary": true
+    },
+    {
+      "row": -5,
+      "col": 16,
+      "lat": 36.0517865,
+      "lon": -118.9633472,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": -13,
+      "lat": 36.0544892,
+      "lon": -119.0602304,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": -12,
+      "lat": 36.0544892,
+      "lon": -119.0568896,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": -11,
+      "lat": 36.0544892,
+      "lon": -119.0535488,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": -10,
+      "lat": 36.0544892,
+      "lon": -119.050208,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": -7,
+      "lat": 36.0544892,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": -6,
+      "lat": 36.0544892,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": -5,
+      "lat": 36.0544892,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": -4,
+      "lat": 36.0544892,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": -3,
+      "lat": 36.0544892,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": -2,
+      "lat": 36.0544892,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": -1,
+      "lat": 36.0544892,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": 0,
+      "lat": 36.0544892,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": 1,
+      "lat": 36.0544892,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": 2,
+      "lat": 36.0544892,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": 3,
+      "lat": 36.0544892,
+      "lon": -119.0067776,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": 4,
+      "lat": 36.0544892,
+      "lon": -119.0034368,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": 5,
+      "lat": 36.0544892,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": 6,
+      "lat": 36.0544892,
+      "lon": -118.9967552,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": 7,
+      "lat": 36.0544892,
+      "lon": -118.9934144,
+      "inside_boundary": true
+    },
+    {
+      "row": -4,
+      "col": 13,
+      "lat": 36.0544892,
+      "lon": -118.9733696,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": 14,
+      "lat": 36.0544892,
+      "lon": -118.9700288,
+      "inside_boundary": false
+    },
+    {
+      "row": -4,
+      "col": 15,
+      "lat": 36.0544892,
+      "lon": -118.966688,
+      "inside_boundary": false
+    },
+    {
+      "row": -3,
+      "col": -14,
+      "lat": 36.0571919,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -13,
+      "lat": 36.0571919,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -12,
+      "lat": 36.0571919,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -11,
+      "lat": 36.0571919,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -10,
+      "lat": 36.0571919,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -9,
+      "lat": 36.0571919,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -7,
+      "lat": 36.0571919,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": -3,
+      "col": -6,
+      "lat": 36.0571919,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -5,
+      "lat": 36.0571919,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -4,
+      "lat": 36.0571919,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -3,
+      "lat": 36.0571919,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -2,
+      "lat": 36.0571919,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": -1,
+      "lat": 36.0571919,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": 0,
+      "lat": 36.0571919,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": 1,
+      "lat": 36.0571919,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": 2,
+      "lat": 36.0571919,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": -3,
+      "col": 3,
+      "lat": 36.0571919,
+      "lon": -119.0067776,
+      "inside_boundary": false
+    },
+    {
+      "row": -3,
+      "col": 4,
+      "lat": 36.0571919,
+      "lon": -119.0034368,
+      "inside_boundary": false
+    },
+    {
+      "row": -2,
+      "col": -16,
+      "lat": 36.0598946,
+      "lon": -119.0702528,
+      "inside_boundary": false
+    },
+    {
+      "row": -2,
+      "col": -15,
+      "lat": 36.0598946,
+      "lon": -119.066912,
+      "inside_boundary": false
+    },
+    {
+      "row": -2,
+      "col": -14,
+      "lat": 36.0598946,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": -13,
+      "lat": 36.0598946,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": -10,
+      "lat": 36.0598946,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": -9,
+      "lat": 36.0598946,
+      "lon": -119.0468672,
+      "inside_boundary": false
+    },
+    {
+      "row": -2,
+      "col": -8,
+      "lat": 36.0598946,
+      "lon": -119.0435264,
+      "inside_boundary": false
+    },
+    {
+      "row": -2,
+      "col": -7,
+      "lat": 36.0598946,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": -2,
+      "col": -6,
+      "lat": 36.0598946,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": -5,
+      "lat": 36.0598946,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": -4,
+      "lat": 36.0598946,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": -3,
+      "lat": 36.0598946,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": -2,
+      "lat": 36.0598946,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": -1,
+      "lat": 36.0598946,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": 0,
+      "lat": 36.0598946,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": 1,
+      "lat": 36.0598946,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": 2,
+      "lat": 36.0598946,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": 3,
+      "lat": 36.0598946,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": -2,
+      "col": 4,
+      "lat": 36.0598946,
+      "lon": -119.0034368,
+      "inside_boundary": false
+    },
+    {
+      "row": -2,
+      "col": 5,
+      "lat": 36.0598946,
+      "lon": -119.000096,
+      "inside_boundary": false
+    },
+    {
+      "row": -1,
+      "col": -18,
+      "lat": 36.0625973,
+      "lon": -119.0769344,
+      "inside_boundary": false
+    },
+    {
+      "row": -1,
+      "col": -17,
+      "lat": 36.0625973,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -16,
+      "lat": 36.0625973,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -15,
+      "lat": 36.0625973,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -14,
+      "lat": 36.0625973,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -13,
+      "lat": 36.0625973,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -10,
+      "lat": 36.0625973,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -9,
+      "lat": 36.0625973,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -8,
+      "lat": 36.0625973,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -7,
+      "lat": 36.0625973,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -6,
+      "lat": 36.0625973,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -5,
+      "lat": 36.0625973,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -4,
+      "lat": 36.0625973,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -3,
+      "lat": 36.0625973,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -2,
+      "lat": 36.0625973,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": -1,
+      "lat": 36.0625973,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": 0,
+      "lat": 36.0625973,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": 1,
+      "lat": 36.0625973,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": 2,
+      "lat": 36.0625973,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": 3,
+      "lat": 36.0625973,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": 4,
+      "lat": 36.0625973,
+      "lon": -119.0034368,
+      "inside_boundary": true
+    },
+    {
+      "row": -1,
+      "col": 5,
+      "lat": 36.0625973,
+      "lon": -119.000096,
+      "inside_boundary": false
+    },
+    {
+      "row": -1,
+      "col": 6,
+      "lat": 36.0625973,
+      "lon": -118.9967552,
+      "inside_boundary": false
+    },
+    {
+      "row": 0,
+      "col": -18,
+      "lat": 36.0653,
+      "lon": -119.0769344,
+      "inside_boundary": false
+    },
+    {
+      "row": 0,
+      "col": -17,
+      "lat": 36.0653,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -16,
+      "lat": 36.0653,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -15,
+      "lat": 36.0653,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -14,
+      "lat": 36.0653,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -13,
+      "lat": 36.0653,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -10,
+      "lat": 36.0653,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -9,
+      "lat": 36.0653,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -8,
+      "lat": 36.0653,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -7,
+      "lat": 36.0653,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -6,
+      "lat": 36.0653,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -5,
+      "lat": 36.0653,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -4,
+      "lat": 36.0653,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -3,
+      "lat": 36.0653,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -2,
+      "lat": 36.0653,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": -1,
+      "lat": 36.0653,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": 0,
+      "lat": 36.0653,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "lat": 36.0653,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "lat": 36.0653,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "lat": 36.0653,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": 4,
+      "lat": 36.0653,
+      "lon": -119.0034368,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": 5,
+      "lat": 36.0653,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": 0,
+      "col": 6,
+      "lat": 36.0653,
+      "lon": -118.9967552,
+      "inside_boundary": false
+    },
+    {
+      "row": 0,
+      "col": 7,
+      "lat": 36.0653,
+      "lon": -118.9934144,
+      "inside_boundary": false
+    },
+    {
+      "row": 0,
+      "col": 9,
+      "lat": 36.0653,
+      "lon": -118.9867328,
+      "inside_boundary": false
+    },
+    {
+      "row": 0,
+      "col": 11,
+      "lat": 36.0653,
+      "lon": -118.9800512,
+      "inside_boundary": false
+    },
+    {
+      "row": 0,
+      "col": 12,
+      "lat": 36.0653,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": 0,
+      "col": 13,
+      "lat": 36.0653,
+      "lon": -118.9733696,
+      "inside_boundary": false
+    },
+    {
+      "row": 0,
+      "col": 14,
+      "lat": 36.0653,
+      "lon": -118.9700288,
+      "inside_boundary": false
+    },
+    {
+      "row": 1,
+      "col": -18,
+      "lat": 36.0680027,
+      "lon": -119.0769344,
+      "inside_boundary": false
+    },
+    {
+      "row": 1,
+      "col": -17,
+      "lat": 36.0680027,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -16,
+      "lat": 36.0680027,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -15,
+      "lat": 36.0680027,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -14,
+      "lat": 36.0680027,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -13,
+      "lat": 36.0680027,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -12,
+      "lat": 36.0680027,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -11,
+      "lat": 36.0680027,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -10,
+      "lat": 36.0680027,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -9,
+      "lat": 36.0680027,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -8,
+      "lat": 36.0680027,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -7,
+      "lat": 36.0680027,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -6,
+      "lat": 36.0680027,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -5,
+      "lat": 36.0680027,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -4,
+      "lat": 36.0680027,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -3,
+      "lat": 36.0680027,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -2,
+      "lat": 36.0680027,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": -1,
+      "lat": 36.0680027,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "lat": 36.0680027,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "lat": 36.0680027,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "lat": 36.0680027,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "lat": 36.0680027,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "lat": 36.0680027,
+      "lon": -119.0034368,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "lat": 36.0680027,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "lat": 36.0680027,
+      "lon": -118.9967552,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 7,
+      "lat": 36.0680027,
+      "lon": -118.9934144,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 8,
+      "lat": 36.0680027,
+      "lon": -118.9900736,
+      "inside_boundary": false
+    },
+    {
+      "row": 1,
+      "col": 9,
+      "lat": 36.0680027,
+      "lon": -118.9867328,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 10,
+      "lat": 36.0680027,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 11,
+      "lat": 36.0680027,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 12,
+      "lat": 36.0680027,
+      "lon": -118.9767104,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 13,
+      "lat": 36.0680027,
+      "lon": -118.9733696,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 14,
+      "lat": 36.0680027,
+      "lon": -118.9700288,
+      "inside_boundary": true
+    },
+    {
+      "row": 1,
+      "col": 15,
+      "lat": 36.0680027,
+      "lon": -118.966688,
+      "inside_boundary": false
+    },
+    {
+      "row": 2,
+      "col": -18,
+      "lat": 36.0707054,
+      "lon": -119.0769344,
+      "inside_boundary": false
+    },
+    {
+      "row": 2,
+      "col": -17,
+      "lat": 36.0707054,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -16,
+      "lat": 36.0707054,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -15,
+      "lat": 36.0707054,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -14,
+      "lat": 36.0707054,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -13,
+      "lat": 36.0707054,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -12,
+      "lat": 36.0707054,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -11,
+      "lat": 36.0707054,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -10,
+      "lat": 36.0707054,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -9,
+      "lat": 36.0707054,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -8,
+      "lat": 36.0707054,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -7,
+      "lat": 36.0707054,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -6,
+      "lat": 36.0707054,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -5,
+      "lat": 36.0707054,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -4,
+      "lat": 36.0707054,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -3,
+      "lat": 36.0707054,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -2,
+      "lat": 36.0707054,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": -1,
+      "lat": 36.0707054,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "lat": 36.0707054,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "lat": 36.0707054,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "lat": 36.0707054,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "lat": 36.0707054,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "lat": 36.0707054,
+      "lon": -119.0034368,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "lat": 36.0707054,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "lat": 36.0707054,
+      "lon": -118.9967552,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 7,
+      "lat": 36.0707054,
+      "lon": -118.9934144,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 8,
+      "lat": 36.0707054,
+      "lon": -118.9900736,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 9,
+      "lat": 36.0707054,
+      "lon": -118.9867328,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 10,
+      "lat": 36.0707054,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 11,
+      "lat": 36.0707054,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 12,
+      "lat": 36.0707054,
+      "lon": -118.9767104,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 13,
+      "lat": 36.0707054,
+      "lon": -118.9733696,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 14,
+      "lat": 36.0707054,
+      "lon": -118.9700288,
+      "inside_boundary": true
+    },
+    {
+      "row": 2,
+      "col": 15,
+      "lat": 36.0707054,
+      "lon": -118.966688,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -18,
+      "lat": 36.0734081,
+      "lon": -119.0769344,
+      "inside_boundary": false
+    },
+    {
+      "row": 3,
+      "col": -17,
+      "lat": 36.0734081,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -16,
+      "lat": 36.0734081,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -15,
+      "lat": 36.0734081,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -14,
+      "lat": 36.0734081,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -13,
+      "lat": 36.0734081,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -12,
+      "lat": 36.0734081,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -11,
+      "lat": 36.0734081,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -10,
+      "lat": 36.0734081,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -9,
+      "lat": 36.0734081,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -8,
+      "lat": 36.0734081,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -7,
+      "lat": 36.0734081,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -6,
+      "lat": 36.0734081,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -5,
+      "lat": 36.0734081,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -4,
+      "lat": 36.0734081,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -3,
+      "lat": 36.0734081,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -2,
+      "lat": 36.0734081,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": -1,
+      "lat": 36.0734081,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 0,
+      "lat": 36.0734081,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "lat": 36.0734081,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "lat": 36.0734081,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "lat": 36.0734081,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 4,
+      "lat": 36.0734081,
+      "lon": -119.0034368,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 5,
+      "lat": 36.0734081,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 6,
+      "lat": 36.0734081,
+      "lon": -118.9967552,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 7,
+      "lat": 36.0734081,
+      "lon": -118.9934144,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 8,
+      "lat": 36.0734081,
+      "lon": -118.9900736,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 9,
+      "lat": 36.0734081,
+      "lon": -118.9867328,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 10,
+      "lat": 36.0734081,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 11,
+      "lat": 36.0734081,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": 3,
+      "col": 12,
+      "lat": 36.0734081,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": 3,
+      "col": 13,
+      "lat": 36.0734081,
+      "lon": -118.9733696,
+      "inside_boundary": false
+    },
+    {
+      "row": 3,
+      "col": 14,
+      "lat": 36.0734081,
+      "lon": -118.9700288,
+      "inside_boundary": false
+    },
+    {
+      "row": 4,
+      "col": -18,
+      "lat": 36.0761108,
+      "lon": -119.0769344,
+      "inside_boundary": false
+    },
+    {
+      "row": 4,
+      "col": -17,
+      "lat": 36.0761108,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -16,
+      "lat": 36.0761108,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -15,
+      "lat": 36.0761108,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -14,
+      "lat": 36.0761108,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -13,
+      "lat": 36.0761108,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -12,
+      "lat": 36.0761108,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -11,
+      "lat": 36.0761108,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -10,
+      "lat": 36.0761108,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -9,
+      "lat": 36.0761108,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -8,
+      "lat": 36.0761108,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -7,
+      "lat": 36.0761108,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -6,
+      "lat": 36.0761108,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -5,
+      "lat": 36.0761108,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -4,
+      "lat": 36.0761108,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -3,
+      "lat": 36.0761108,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -2,
+      "lat": 36.0761108,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": -1,
+      "lat": 36.0761108,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 0,
+      "lat": 36.0761108,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 1,
+      "lat": 36.0761108,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 2,
+      "lat": 36.0761108,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 3,
+      "lat": 36.0761108,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 4,
+      "lat": 36.0761108,
+      "lon": -119.0034368,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 5,
+      "lat": 36.0761108,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 6,
+      "lat": 36.0761108,
+      "lon": -118.9967552,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 7,
+      "lat": 36.0761108,
+      "lon": -118.9934144,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 8,
+      "lat": 36.0761108,
+      "lon": -118.9900736,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 9,
+      "lat": 36.0761108,
+      "lon": -118.9867328,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 10,
+      "lat": 36.0761108,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": 4,
+      "col": 11,
+      "lat": 36.0761108,
+      "lon": -118.9800512,
+      "inside_boundary": false
+    },
+    {
+      "row": 4,
+      "col": 12,
+      "lat": 36.0761108,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": 5,
+      "col": -18,
+      "lat": 36.0788135,
+      "lon": -119.0769344,
+      "inside_boundary": false
+    },
+    {
+      "row": 5,
+      "col": -17,
+      "lat": 36.0788135,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -16,
+      "lat": 36.0788135,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -15,
+      "lat": 36.0788135,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -14,
+      "lat": 36.0788135,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -13,
+      "lat": 36.0788135,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -12,
+      "lat": 36.0788135,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -11,
+      "lat": 36.0788135,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -10,
+      "lat": 36.0788135,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -9,
+      "lat": 36.0788135,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -8,
+      "lat": 36.0788135,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -7,
+      "lat": 36.0788135,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -6,
+      "lat": 36.0788135,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -5,
+      "lat": 36.0788135,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -4,
+      "lat": 36.0788135,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -3,
+      "lat": 36.0788135,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -2,
+      "lat": 36.0788135,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": -1,
+      "lat": 36.0788135,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 0,
+      "lat": 36.0788135,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 1,
+      "lat": 36.0788135,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 2,
+      "lat": 36.0788135,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 3,
+      "lat": 36.0788135,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 4,
+      "lat": 36.0788135,
+      "lon": -119.0034368,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 5,
+      "lat": 36.0788135,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 6,
+      "lat": 36.0788135,
+      "lon": -118.9967552,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 7,
+      "lat": 36.0788135,
+      "lon": -118.9934144,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 8,
+      "lat": 36.0788135,
+      "lon": -118.9900736,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 9,
+      "lat": 36.0788135,
+      "lon": -118.9867328,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 10,
+      "lat": 36.0788135,
+      "lon": -118.983392,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 11,
+      "lat": 36.0788135,
+      "lon": -118.9800512,
+      "inside_boundary": true
+    },
+    {
+      "row": 5,
+      "col": 12,
+      "lat": 36.0788135,
+      "lon": -118.9767104,
+      "inside_boundary": false
+    },
+    {
+      "row": 6,
+      "col": -19,
+      "lat": 36.0815162,
+      "lon": -119.0802752,
+      "inside_boundary": false
+    },
+    {
+      "row": 6,
+      "col": -18,
+      "lat": 36.0815162,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -17,
+      "lat": 36.0815162,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -16,
+      "lat": 36.0815162,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -15,
+      "lat": 36.0815162,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -13,
+      "lat": 36.0815162,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -12,
+      "lat": 36.0815162,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -11,
+      "lat": 36.0815162,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -10,
+      "lat": 36.0815162,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -9,
+      "lat": 36.0815162,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -8,
+      "lat": 36.0815162,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -7,
+      "lat": 36.0815162,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -6,
+      "lat": 36.0815162,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -5,
+      "lat": 36.0815162,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -4,
+      "lat": 36.0815162,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -3,
+      "lat": 36.0815162,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -2,
+      "lat": 36.0815162,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": -1,
+      "lat": 36.0815162,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": 0,
+      "lat": 36.0815162,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": 1,
+      "lat": 36.0815162,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": 2,
+      "lat": 36.0815162,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": 3,
+      "lat": 36.0815162,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": 4,
+      "lat": 36.0815162,
+      "lon": -119.0034368,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": 5,
+      "lat": 36.0815162,
+      "lon": -119.000096,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": 6,
+      "lat": 36.0815162,
+      "lon": -118.9967552,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": 7,
+      "lat": 36.0815162,
+      "lon": -118.9934144,
+      "inside_boundary": true
+    },
+    {
+      "row": 6,
+      "col": 8,
+      "lat": 36.0815162,
+      "lon": -118.9900736,
+      "inside_boundary": false
+    },
+    {
+      "row": 6,
+      "col": 9,
+      "lat": 36.0815162,
+      "lon": -118.9867328,
+      "inside_boundary": false
+    },
+    {
+      "row": 6,
+      "col": 10,
+      "lat": 36.0815162,
+      "lon": -118.983392,
+      "inside_boundary": false
+    },
+    {
+      "row": 6,
+      "col": 11,
+      "lat": 36.0815162,
+      "lon": -118.9800512,
+      "inside_boundary": false
+    },
+    {
+      "row": 7,
+      "col": -19,
+      "lat": 36.0842189,
+      "lon": -119.0802752,
+      "inside_boundary": false
+    },
+    {
+      "row": 7,
+      "col": -18,
+      "lat": 36.0842189,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -17,
+      "lat": 36.0842189,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -16,
+      "lat": 36.0842189,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -15,
+      "lat": 36.0842189,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -13,
+      "lat": 36.0842189,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -12,
+      "lat": 36.0842189,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -11,
+      "lat": 36.0842189,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -10,
+      "lat": 36.0842189,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -9,
+      "lat": 36.0842189,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -8,
+      "lat": 36.0842189,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -7,
+      "lat": 36.0842189,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -6,
+      "lat": 36.0842189,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -5,
+      "lat": 36.0842189,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -4,
+      "lat": 36.0842189,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -3,
+      "lat": 36.0842189,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -2,
+      "lat": 36.0842189,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": -1,
+      "lat": 36.0842189,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": 0,
+      "lat": 36.0842189,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": 1,
+      "lat": 36.0842189,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": 2,
+      "lat": 36.0842189,
+      "lon": -119.0101184,
+      "inside_boundary": false
+    },
+    {
+      "row": 7,
+      "col": 3,
+      "lat": 36.0842189,
+      "lon": -119.0067776,
+      "inside_boundary": true
+    },
+    {
+      "row": 7,
+      "col": 4,
+      "lat": 36.0842189,
+      "lon": -119.0034368,
+      "inside_boundary": false
+    },
+    {
+      "row": 7,
+      "col": 5,
+      "lat": 36.0842189,
+      "lon": -119.000096,
+      "inside_boundary": false
+    },
+    {
+      "row": 7,
+      "col": 6,
+      "lat": 36.0842189,
+      "lon": -118.9967552,
+      "inside_boundary": false
+    },
+    {
+      "row": 7,
+      "col": 7,
+      "lat": 36.0842189,
+      "lon": -118.9934144,
+      "inside_boundary": false
+    },
+    {
+      "row": 7,
+      "col": 8,
+      "lat": 36.0842189,
+      "lon": -118.9900736,
+      "inside_boundary": false
+    },
+    {
+      "row": 8,
+      "col": -18,
+      "lat": 36.0869216,
+      "lon": -119.0769344,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -17,
+      "lat": 36.0869216,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -16,
+      "lat": 36.0869216,
+      "lon": -119.0702528,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -15,
+      "lat": 36.0869216,
+      "lon": -119.066912,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -13,
+      "lat": 36.0869216,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -12,
+      "lat": 36.0869216,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -11,
+      "lat": 36.0869216,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -10,
+      "lat": 36.0869216,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -9,
+      "lat": 36.0869216,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -8,
+      "lat": 36.0869216,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -7,
+      "lat": 36.0869216,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -6,
+      "lat": 36.0869216,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -5,
+      "lat": 36.0869216,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -4,
+      "lat": 36.0869216,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -3,
+      "lat": 36.0869216,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -2,
+      "lat": 36.0869216,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": -1,
+      "lat": 36.0869216,
+      "lon": -119.0201408,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": 0,
+      "lat": 36.0869216,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": 1,
+      "lat": 36.0869216,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 8,
+      "col": 2,
+      "lat": 36.0869216,
+      "lon": -119.0101184,
+      "inside_boundary": false
+    },
+    {
+      "row": 8,
+      "col": 3,
+      "lat": 36.0869216,
+      "lon": -119.0067776,
+      "inside_boundary": false
+    },
+    {
+      "row": 9,
+      "col": -17,
+      "lat": 36.0896243,
+      "lon": -119.0735936,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -16,
+      "lat": 36.0896243,
+      "lon": -119.0702528,
+      "inside_boundary": false
+    },
+    {
+      "row": 9,
+      "col": -15,
+      "lat": 36.0896243,
+      "lon": -119.066912,
+      "inside_boundary": false
+    },
+    {
+      "row": 9,
+      "col": -14,
+      "lat": 36.0896243,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -13,
+      "lat": 36.0896243,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -12,
+      "lat": 36.0896243,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -11,
+      "lat": 36.0896243,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -10,
+      "lat": 36.0896243,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -9,
+      "lat": 36.0896243,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -8,
+      "lat": 36.0896243,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -7,
+      "lat": 36.0896243,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -6,
+      "lat": 36.0896243,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -5,
+      "lat": 36.0896243,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -4,
+      "lat": 36.0896243,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -2,
+      "lat": 36.0896243,
+      "lon": -119.0234816,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": -1,
+      "lat": 36.0896243,
+      "lon": -119.0201408,
+      "inside_boundary": false
+    },
+    {
+      "row": 9,
+      "col": 0,
+      "lat": 36.0896243,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": 1,
+      "lat": 36.0896243,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 9,
+      "col": 2,
+      "lat": 36.0896243,
+      "lon": -119.0101184,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -16,
+      "lat": 36.092327,
+      "lon": -119.0702528,
+      "inside_boundary": false
+    },
+    {
+      "row": 10,
+      "col": -15,
+      "lat": 36.092327,
+      "lon": -119.066912,
+      "inside_boundary": false
+    },
+    {
+      "row": 10,
+      "col": -14,
+      "lat": 36.092327,
+      "lon": -119.0635712,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -13,
+      "lat": 36.092327,
+      "lon": -119.0602304,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -12,
+      "lat": 36.092327,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -11,
+      "lat": 36.092327,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -10,
+      "lat": 36.092327,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -9,
+      "lat": 36.092327,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -8,
+      "lat": 36.092327,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -7,
+      "lat": 36.092327,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -6,
+      "lat": 36.092327,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -5,
+      "lat": 36.092327,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -4,
+      "lat": 36.092327,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": -3,
+      "lat": 36.092327,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": 0,
+      "lat": 36.092327,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": 1,
+      "lat": 36.092327,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 10,
+      "col": 2,
+      "lat": 36.092327,
+      "lon": -119.0101184,
+      "inside_boundary": false
+    },
+    {
+      "row": 11,
+      "col": -15,
+      "lat": 36.0950297,
+      "lon": -119.066912,
+      "inside_boundary": false
+    },
+    {
+      "row": 11,
+      "col": -14,
+      "lat": 36.0950297,
+      "lon": -119.0635712,
+      "inside_boundary": false
+    },
+    {
+      "row": 11,
+      "col": -13,
+      "lat": 36.0950297,
+      "lon": -119.0602304,
+      "inside_boundary": false
+    },
+    {
+      "row": 11,
+      "col": -12,
+      "lat": 36.0950297,
+      "lon": -119.0568896,
+      "inside_boundary": false
+    },
+    {
+      "row": 11,
+      "col": -11,
+      "lat": 36.0950297,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": -10,
+      "lat": 36.0950297,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": -9,
+      "lat": 36.0950297,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": -8,
+      "lat": 36.0950297,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": -7,
+      "lat": 36.0950297,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": -6,
+      "lat": 36.0950297,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": -5,
+      "lat": 36.0950297,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": -4,
+      "lat": 36.0950297,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": -3,
+      "lat": 36.0950297,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": 0,
+      "lat": 36.0950297,
+      "lon": -119.0168,
+      "inside_boundary": true
+    },
+    {
+      "row": 11,
+      "col": 1,
+      "lat": 36.0950297,
+      "lon": -119.0134592,
+      "inside_boundary": true
+    },
+    {
+      "row": 12,
+      "col": -13,
+      "lat": 36.0977324,
+      "lon": -119.0602304,
+      "inside_boundary": false
+    },
+    {
+      "row": 12,
+      "col": -12,
+      "lat": 36.0977324,
+      "lon": -119.0568896,
+      "inside_boundary": false
+    },
+    {
+      "row": 12,
+      "col": -11,
+      "lat": 36.0977324,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 12,
+      "col": -10,
+      "lat": 36.0977324,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 12,
+      "col": -9,
+      "lat": 36.0977324,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 12,
+      "col": -8,
+      "lat": 36.0977324,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 12,
+      "col": -7,
+      "lat": 36.0977324,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 12,
+      "col": -5,
+      "lat": 36.0977324,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 12,
+      "col": -3,
+      "lat": 36.0977324,
+      "lon": -119.0268224,
+      "inside_boundary": true
+    },
+    {
+      "row": 12,
+      "col": 0,
+      "lat": 36.0977324,
+      "lon": -119.0168,
+      "inside_boundary": false
+    },
+    {
+      "row": 12,
+      "col": 1,
+      "lat": 36.0977324,
+      "lon": -119.0134592,
+      "inside_boundary": false
+    },
+    {
+      "row": 13,
+      "col": -13,
+      "lat": 36.1004351,
+      "lon": -119.0602304,
+      "inside_boundary": false
+    },
+    {
+      "row": 13,
+      "col": -12,
+      "lat": 36.1004351,
+      "lon": -119.0568896,
+      "inside_boundary": true
+    },
+    {
+      "row": 13,
+      "col": -11,
+      "lat": 36.1004351,
+      "lon": -119.0535488,
+      "inside_boundary": true
+    },
+    {
+      "row": 13,
+      "col": -10,
+      "lat": 36.1004351,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 13,
+      "col": -9,
+      "lat": 36.1004351,
+      "lon": -119.0468672,
+      "inside_boundary": true
+    },
+    {
+      "row": 13,
+      "col": -8,
+      "lat": 36.1004351,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 13,
+      "col": -7,
+      "lat": 36.1004351,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 13,
+      "col": -6,
+      "lat": 36.1004351,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 13,
+      "col": -5,
+      "lat": 36.1004351,
+      "lon": -119.033504,
+      "inside_boundary": true
+    },
+    {
+      "row": 13,
+      "col": -4,
+      "lat": 36.1004351,
+      "lon": -119.0301632,
+      "inside_boundary": true
+    },
+    {
+      "row": 13,
+      "col": -3,
+      "lat": 36.1004351,
+      "lon": -119.0268224,
+      "inside_boundary": false
+    },
+    {
+      "row": 14,
+      "col": -12,
+      "lat": 36.1031378,
+      "lon": -119.0568896,
+      "inside_boundary": false
+    },
+    {
+      "row": 14,
+      "col": -11,
+      "lat": 36.1031378,
+      "lon": -119.0535488,
+      "inside_boundary": false
+    },
+    {
+      "row": 14,
+      "col": -10,
+      "lat": 36.1031378,
+      "lon": -119.050208,
+      "inside_boundary": true
+    },
+    {
+      "row": 14,
+      "col": -9,
+      "lat": 36.1031378,
+      "lon": -119.0468672,
+      "inside_boundary": false
+    },
+    {
+      "row": 14,
+      "col": -8,
+      "lat": 36.1031378,
+      "lon": -119.0435264,
+      "inside_boundary": false
+    },
+    {
+      "row": 14,
+      "col": -7,
+      "lat": 36.1031378,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 14,
+      "col": -6,
+      "lat": 36.1031378,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 14,
+      "col": -5,
+      "lat": 36.1031378,
+      "lon": -119.033504,
+      "inside_boundary": false
+    },
+    {
+      "row": 14,
+      "col": -4,
+      "lat": 36.1031378,
+      "lon": -119.0301632,
+      "inside_boundary": false
+    },
+    {
+      "row": 14,
+      "col": -3,
+      "lat": 36.1031378,
+      "lon": -119.0268224,
+      "inside_boundary": false
+    },
+    {
+      "row": 15,
+      "col": -11,
+      "lat": 36.1058405,
+      "lon": -119.0535488,
+      "inside_boundary": false
+    },
+    {
+      "row": 15,
+      "col": -10,
+      "lat": 36.1058405,
+      "lon": -119.050208,
+      "inside_boundary": false
+    },
+    {
+      "row": 15,
+      "col": -7,
+      "lat": 36.1058405,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 15,
+      "col": -6,
+      "lat": 36.1058405,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 16,
+      "col": -8,
+      "lat": 36.1085432,
+      "lon": -119.0435264,
+      "inside_boundary": false
+    },
+    {
+      "row": 16,
+      "col": -7,
+      "lat": 36.1085432,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 16,
+      "col": -6,
+      "lat": 36.1085432,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 17,
+      "col": -8,
+      "lat": 36.1112459,
+      "lon": -119.0435264,
+      "inside_boundary": true
+    },
+    {
+      "row": 17,
+      "col": -7,
+      "lat": 36.1112459,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 17,
+      "col": -6,
+      "lat": 36.1112459,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 18,
+      "col": -8,
+      "lat": 36.1139486,
+      "lon": -119.0435264,
+      "inside_boundary": false
+    },
+    {
+      "row": 18,
+      "col": -7,
+      "lat": 36.1139486,
+      "lon": -119.0401856,
+      "inside_boundary": true
+    },
+    {
+      "row": 18,
+      "col": -6,
+      "lat": 36.1139486,
+      "lon": -119.0368448,
+      "inside_boundary": true
+    },
+    {
+      "row": 19,
+      "col": -7,
+      "lat": 36.1166513,
+      "lon": -119.0401856,
+      "inside_boundary": false
+    },
+    {
+      "row": 19,
+      "col": -6,
+      "lat": 36.1166513,
+      "lon": -119.0368448,
+      "inside_boundary": false
+    },
+    {
+      "row": -2,
+      "col": -12,
+      "lat": 36.0598946,
+      "lon": -119.0568896,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 0
+    },
+    {
+      "row": -2,
+      "col": -11,
+      "lat": 36.0598946,
+      "lon": -119.0535488,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 0
+    },
+    {
+      "row": -1,
+      "col": -12,
+      "lat": 36.0625973,
+      "lon": -119.0568896,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 0
+    },
+    {
+      "row": -1,
+      "col": -11,
+      "lat": 36.0625973,
+      "lon": -119.0535488,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 0
+    },
+    {
+      "row": 0,
+      "col": -12,
+      "lat": 36.0653,
+      "lon": -119.0568896,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 0
+    },
+    {
+      "row": 0,
+      "col": -11,
+      "lat": 36.0653,
+      "lon": -119.0535488,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 0
+    },
+    {
+      "row": 9,
+      "col": -3,
+      "lat": 36.0896243,
+      "lon": -119.0268224,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 2
+    },
+    {
+      "row": 6,
+      "col": -14,
+      "lat": 36.0815162,
+      "lon": -119.0635712,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 4
+    },
+    {
+      "row": 7,
+      "col": -14,
+      "lat": 36.0842189,
+      "lon": -119.0635712,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 4
+    },
+    {
+      "row": 8,
+      "col": -14,
+      "lat": 36.0869216,
+      "lon": -119.0635712,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 4
+    },
+    {
+      "row": 12,
+      "col": -6,
+      "lat": 36.0977324,
+      "lon": -119.0368448,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 5
+    },
+    {
+      "row": 12,
+      "col": -4,
+      "lat": 36.0977324,
+      "lon": -119.0301632,
+      "inside_boundary": false,
+      "hole_fill": true,
+      "hole": 5
+    }
+  ]
+}

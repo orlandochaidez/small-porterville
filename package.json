@@ -1,0 +1,17 @@
+{
+  "name": "small-porterville",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "check": "node render.js --check-only",
+    "render": "node render.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cesium": "^1.147.0",
+    "playwright": "^1.65.1"
+  }
+}

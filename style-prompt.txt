@@ -1,0 +1,8 @@
+LOCKED STYLE — approved by Orlando 2026-11-30, from render-redraw-high.png
+Model: gpt-image-2, size 2048x2048, quality high, endpoint /v1/images/edits, single input image (the Google 3D render for that tile).
+Cost per tile: about $0.44 total (14,272 output tokens at $30/M = $0.428, plus ~1,704 input tokens).
+
+Prompt (exact, used for the locked tile):
+Redraw this exact aerial city block as a clean flat isometric illustrated map tile, in the style of SmallSF: flat muted colors, soft short shadows, simple clean rooftops, light grey roads with faint lane markings, small green trees, tiny simplified parked cars. Preserve the exact geometry and layout of the input image: keep every street, intersection, building, rooftop, parking lot and tree in the same place, same size, same orientation, same diagonal Main Street running southwest to northeast. Change only the rendering style from photorealistic aerial photo to flat illustration. Do NOT add, remove, move or invent any buildings, roads, lots or trees. Do NOT add any text, labels, numbers, logos, watermarks or street names. Do NOT add a diorama base, pedestal, frame or white border. Fill the entire square edge to edge with the map.
+
+Known deviation in the locked tile: trees came out denser and rounder than the source render, especially along parking lots. Accept that as part of the locked style, do not chase it tile by tile.

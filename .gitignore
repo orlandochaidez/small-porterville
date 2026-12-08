@@ -1,0 +1,23 @@
+# Render outputs and bulk data — not in git
+tiles/
+city-tiles/
+edge-checks/
+node_modules/
+*.png
+*.jpg
+*.jpeg
+city-manifest.json
+manifest.json
+depth-grid.json
+streets.json
+check-log.json
+check-result.json
+render-log.json
+stitched-*-report.json
+stitched-report.json
+dbg*.js
+debug_*.js
+verify_*.js
+patch_*.py
+push_*.py
+__pycache__/
